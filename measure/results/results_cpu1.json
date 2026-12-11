@@ -1,0 +1,1296 @@
+{
+  "chrome": "153.0.8010.12",
+  "cpu_throttling": 1,
+  "tti": {
+    "tti": 56,
+    "tbt": 0,
+    "pending": false
+  },
+  "load_metrics": {
+    "LayoutCount": 2,
+    "RecalcStyleCount": 22,
+    "Nodes": 1089,
+    "JSHeapUsedSize": 4832588,
+    "LayoutDuration": 0.006843,
+    "RecalcStyleDuration": 0.004857,
+    "ScriptDuration": 0.011293,
+    "TaskDuration": 0.102785
+  },
+  "scenario_delta": {
+    "LayoutCount": 69,
+    "RecalcStyleCount": 546,
+    "LayoutDuration": 0.059343,
+    "RecalcStyleDuration": 0.111051,
+    "ScriptDuration": 0.078435
+  },
+  "trace_counts": {
+    "Layout": 73,
+    "Paint": 292,
+    "UpdateLayoutTree": 548,
+    "PrePaint": 921,
+    "Layerize": 306
+  },
+  "dom_pages": {
+    "#users": {
+      "nodes": 94,
+      "depth": 11,
+      "deepest": "button.linkbtn"
+    },
+    "#logs": {
+      "nodes": 307,
+      "depth": 11,
+      "deepest": "code"
+    },
+    "#profile": {
+      "nodes": 65,
+      "depth": 8,
+      "deepest": "span"
+    },
+    "#trip/107/resources": {
+      "nodes": 85,
+      "depth": 8,
+      "deepest": "b"
+    },
+    "#trip/new": {
+      "nodes": 79,
+      "depth": 9,
+      "deepest": "input.ctl"
+    },
+    "#reports": {
+      "nodes": 73,
+      "depth": 9,
+      "deepest": "input.ctl"
+    },
+    "#stats": {
+      "nodes": 84,
+      "depth": 9,
+      "deepest": "input.ctl"
+    },
+    "#refs": {
+      "nodes": 133,
+      "depth": 11,
+      "deepest": "button.linkbtn"
+    },
+    "#trip/104": {
+      "nodes": 93,
+      "depth": 10,
+      "deepest": "b"
+    },
+    "#list": {
+      "nodes": 219,
+      "depth": 10,
+      "deepest": "option"
+    }
+  },
+  "css_coverage": [
+    {
+      "url": "http://127.0.0.1:8000/style.css",
+      "bytes": 18600,
+      "used": 15041,
+      "unused_share": 0.19134408602150532
+    }
+  ],
+  "fps": {
+    "fps": 60.0043721027972,
+    "minFps": 59.98800239952027,
+    "frames": 241,
+    "over": 0,
+    "overShare": 0,
+    "dropped": 0,
+    "droppedShare": 0,
+    "worst": 16.80000000000291,
+    "range": 1092
+  },
+  "anim_fps": {
+    "fps": 60.00366615806414,
+    "minFps": 60,
+    "frames": 91,
+    "over": 0,
+    "overShare": 0,
+    "dropped": 0,
+    "droppedShare": 0,
+    "worst": 16.799999999999272
+  },
+  "inp_before_longtask": {
+    "p75": 24,
+    "max": 40,
+    "n": 40,
+    "withLong": 40,
+    "nLong": 0
+  },
+  "audit": {
+    "anim": {
+      "total": 84,
+      "ok": 84,
+      "share": 1,
+      "bad": [],
+      "distinct": [
+        150,
+        250
+      ]
+    },
+    "dtap": {
+      "content": "width=device-width, initial-scale=1.0",
+      "deviceWidth": true,
+      "blocksZoom": false,
+      "total": 32,
+      "covered": 32,
+      "share": 1,
+      "sample": []
+    },
+    "spec": {
+      "max": [
+        0,
+        1,
+        0
+      ],
+      "maxSel": ":root",
+      "total": 281,
+      "above": 0,
+      "share": 0,
+      "top": [
+        "0-1-0  :root",
+        "0-1-0  .wrap",
+        "0-1-0  .screen",
+        "0-1-0  .block",
+        "0-1-0  .gallery"
+      ]
+    },
+    "css": {
+      "rules": 218,
+      "bytes": 21468,
+      "unusedRules": 123,
+      "unusedBytes": 12461,
+      "share": 0.5804453139556549,
+      "cumShare": 0.1169647847959754,
+      "pages": 13
+    },
+    "dom": {
+      "nodes": 219,
+      "depth": 10,
+      "deepest": "option"
+    },
+    "bundle": {
+      "files": {
+        "/style.css": {
+          "transfer": 5359,
+          "encoded": 5059,
+          "decoded": 18787,
+          "gzip": true
+        },
+        "/logger.js": {
+          "transfer": 1560,
+          "encoded": 1260,
+          "decoded": 2607,
+          "gzip": true
+        },
+        "/app.js": {
+          "transfer": 19834,
+          "encoded": 19534,
+          "decoded": 66985,
+          "gzip": true
+        }
+      },
+      "js": {
+        "transfer": 21394,
+        "decoded": 69592,
+        "encoded": 20794
+      },
+      "css": {
+        "transfer": 5359,
+        "decoded": 18787,
+        "encoded": 5059
+      },
+      "gzip": true
+    }
+  },
+  "gestures": {
+    "gest": {
+      "total": 12,
+      "ok": 12,
+      "log": [
+        "свайп→left ✓",
+        "свайп→right ✓",
+        "свайп→up ✓",
+        "свайп→down ✓",
+        "одиночный→tap ✓",
+        "свайп→left ✓",
+        "свайп→right ✓",
+        "свайп→up ✓",
+        "свайп→down ✓",
+        "одиночный→tap ✓",
+        "перетащите→drag ✓",
+        "перетащите→drag ✓"
+      ]
+    },
+    "dtap": null
+  },
+  "report": {
+    "url": "http://127.0.0.1:8000/?perf=1#list",
+    "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.0.0 Safari/537.36",
+    "viewport": [
+      1280,
+      900
+    ],
+    "at": "2026-12-01T02:04:03.091Z",
+    "rows": [
+      {
+        "grp": 1,
+        "k": "fp",
+        "name": "First Paint (FP)",
+        "value": "56 мс",
+        "thr": "—",
+        "status": "Good",
+        "tool": "PerformanceObserver: paint",
+        "rec": "Встроить критический CSS шапки, убрать блокирующие скрипты из <head> (defer)"
+      },
+      {
+        "grp": 1,
+        "k": "fcp",
+        "name": "First Contentful Paint (FCP)",
+        "value": "56 мс",
+        "thr": "≤ 1,8 с",
+        "status": "Good",
+        "tool": "PerformanceObserver: paint",
+        "rec": "Загружать app.js с defer, встроить критический CSS, отдавать статику со сжатием"
+      },
+      {
+        "grp": 1,
+        "k": "lcp",
+        "name": "Largest Contentful Paint (LCP)",
+        "value": "104 мс · h2 (6902 px²)",
+        "thr": "≤ 2,5 с",
+        "status": "Good",
+        "tool": "PerformanceObserver: largest-contentful-paint",
+        "rec": "Рендерить заголовок и карточки без ожидания второго запроса /api/me → /api/trips (отдавать данные одним запросом или SSR)"
+      },
+      {
+        "grp": 1,
+        "k": "tti",
+        "name": "Time to Interactive (TTI)",
+        "value": "56 мс",
+        "thr": "≤ 3,9 с",
+        "status": "Good",
+        "tool": "longtask: 5 с без задач > 50 мс после FCP",
+        "rec": "Сократить работу главного потока при старте: дробить рендер, откладывать некритичные модули"
+      },
+      {
+        "grp": 1,
+        "k": "tbt",
+        "name": "Total Blocking Time (TBT)",
+        "value": "0 мс",
+        "thr": "≤ 200 мс",
+        "status": "Good",
+        "tool": "longtask: Σ(duration − 50 мс) между FCP и TTI",
+        "rec": "Дробить длинные задачи (scheduler.yield / setTimeout), не строить всю страницу одной строкой innerHTML"
+      },
+      {
+        "grp": 1,
+        "k": "cls",
+        "name": "Cumulative Layout Shift (CLS)",
+        "value": "0,000 (сдвигов: 0, исключено синтетических: 66)",
+        "thr": "≤ 0,1",
+        "status": "Good",
+        "tool": "PerformanceObserver: layout-shift",
+        "rec": "Показывать страницу только в готовом виде (класс booting), задавать размеры изображений"
+      },
+      {
+        "grp": 1,
+        "k": "inp",
+        "name": "Interaction to Next Paint (INP)",
+        "value": "p75 24 мс · макс. 40 мс · n=40 · с длинной задачей 312 мс",
+        "thr": "≤ 200 мс",
+        "status": "Good",
+        "tool": "PerformanceObserver: event (p75)",
+        "rec": "Не перерисовывать весь #app на каждое действие; выносить тяжёлую работу из обработчиков"
+      },
+      {
+        "grp": 1,
+        "k": "fps",
+        "name": "Frame rate (FPS)",
+        "value": "прокрутка 60,0 (мин. 60,0) · анимация карточек 60,0 (мин. 60,0)",
+        "thr": "60, минимум 30",
+        "status": "Good",
+        "tool": "rAF-счётчик: программная прокрутка и анимация карточек",
+        "rec": "Анимировать только transform/opacity, не менять геометрию при прокрутке"
+      },
+      {
+        "grp": 1,
+        "k": "lt",
+        "name": "Long Tasks",
+        "value": "0 шт., Σ 0 мс · искусственных: 1 (301 мс)",
+        "thr": "минимум",
+        "status": "Good",
+        "tool": "PerformanceObserver: longtask",
+        "rec": "Разбивать обработку на части < 50 мс, переносить вычисления в Web Worker"
+      },
+      {
+        "grp": 1,
+        "k": "jank",
+        "name": "Scroll jank",
+        "value": "0,0 % пропущенных кадров (> 25 мс) · > 16,7 мс: 0,0 % · худший кадр 17 мс",
+        "thr": "≈ 0",
+        "status": "Good",
+        "tool": "rAF-тайминги кадров при прокрутке",
+        "rec": "Убрать тяжёлые box-shadow/clip-path на больших блоках, использовать content-visibility для длинных таблиц"
+      },
+      {
+        "grp": 2,
+        "k": "il",
+        "name": "Input latency",
+        "value": "p75 14 мс · макс. 16 мс · n=40",
+        "thr": "≤ 100 мс",
+        "status": "Good",
+        "tool": "pointerdown/keydown → rAF",
+        "rec": "Обработчики pointerdown/keydown держать короткими, тяжёлое — после кадра (requestAnimationFrame + setTimeout)"
+      },
+      {
+        "grp": 2,
+        "k": "click",
+        "name": "Click response time",
+        "value": "p75 31 мс · макс. 34 мс · n=40",
+        "thr": "≤ 100 мс",
+        "status": "Good",
+        "tool": "click → изменение DOM → rAF",
+        "rec": "Точечно обновлять изменившийся узел вместо полной перерисовки страницы"
+      },
+      {
+        "grp": 2,
+        "k": "hover",
+        "name": "Hover response time",
+        "value": "p75 13 мс · макс. 16 мс · n=152",
+        "thr": "≤ 50 мс",
+        "status": "Good",
+        "tool": "pointerover → rAF",
+        "rec": "Hover-эффекты только на transform/opacity/цвете, без пересчёта макета"
+      },
+      {
+        "grp": 2,
+        "k": "anim",
+        "name": "Animation duration consistency",
+        "value": "100,0 % (84/84; длительности: 150, 250 мс)",
+        "thr": "100 %",
+        "status": "Good",
+        "tool": "DOM-аудит getComputedStyle + getAnimations()",
+        "rec": "Задавать длительности только через токены --t-fast/--t-base/--t-slow"
+      },
+      {
+        "grp": 2,
+        "k": "gest",
+        "name": "Gesture recognition accuracy",
+        "value": "100,0 % (12/12)",
+        "thr": "≈ 100 %",
+        "status": "Good",
+        "tool": "Pointer Events, эмуляция тача DevTools",
+        "rec": "Задавать touch-action: none зонам жестов, порог распознавания свайпа ≥ 30 px"
+      },
+      {
+        "grp": 2,
+        "k": "dtap",
+        "name": "Double-tap zoom prevention",
+        "value": "viewport: device-width; touch-action у 32/32 интерактивных",
+        "thr": "обязательно",
+        "status": "Good",
+        "tool": "meta viewport + getComputedStyle(touch-action)",
+        "rec": "Сохранять touch-action: manipulation у интерактивных элементов и viewport без запрета масштабирования"
+      },
+      {
+        "grp": 3,
+        "k": "bundle",
+        "name": "Bundle size",
+        "value": "JS 68,0 КБ · CSS 18,3 КБ; по сети 25,2 КБ (gzip)",
+        "thr": "бюджет JS ≤ 170 КБ",
+        "status": "Good",
+        "tool": "Resource Timing + measure/bundle_report.py",
+        "rec": "Сохранять gzip и ETag-кеширование статики; при росте кода — минификация"
+      },
+      {
+        "grp": 3,
+        "k": "dom",
+        "name": "DOM size",
+        "value": "219 узлов",
+        "thr": "≤ 1500",
+        "status": "Good",
+        "tool": "обход document.documentElement",
+        "rec": "Выводить длинные списки постранично (журнал — по 25 записей)"
+      },
+      {
+        "grp": 3,
+        "k": "depth",
+        "name": "DOM depth",
+        "value": "10 (option)",
+        "thr": "≤ 32",
+        "status": "Good",
+        "tool": "обход дерева",
+        "rec": "Упростить вложенность обёрток subgrid (.wrap → .screen → .block → .row …)"
+      },
+      {
+        "grp": 3,
+        "k": "spec",
+        "name": "CSS specificity max",
+        "value": "0-1-0 «:root»; выше 0-1-0: 0,0 %",
+        "thr": "≤ 0-1-0",
+        "status": "Good",
+        "tool": "разбор document.styleSheets",
+        "rec": "Контекст и состояния писать в :where(), новые правила — на уровне одного класса"
+      },
+      {
+        "grp": 3,
+        "k": "unused",
+        "name": "Unused CSS rate",
+        "value": "11,7 % за сеанс (13 стр.); на одной странице 58,0 %",
+        "thr": "≤ 20 %",
+        "status": "Good",
+        "tool": "Coverage (DevTools) + querySelector-аудит",
+        "rec": "Удалять правила вместе с разметкой, проверять файл вкладкой Coverage"
+      },
+      {
+        "grp": 3,
+        "k": "mem",
+        "name": "Memory footprint",
+        "value": "5,1 МБ (мин. 3,3, макс. 6,9), тренд -0,45 МБ/мин, сэмплов 20",
+        "thr": "без роста",
+        "status": "Good",
+        "tool": "performance.memory, сэмпл каждые 5 с",
+        "rec": "Снимать обработчики и таймеры при уходе со страницы, не хранить старые выборки в ui"
+      },
+      {
+        "grp": 3,
+        "k": "rr",
+        "name": "Repaint and reflow count",
+        "value": "обновлений #app: 133, из них полных перерисовок: 0; изменено узлов за обновление: медиана 19",
+        "thr": "минимум",
+        "status": "Good",
+        "tool": "MutationObserver + DevTools Rendering / Performance",
+        "rec": "Сохранять точечное обновление DOM (patch), не читать геометрию сразу после записи стилей"
+      }
+    ],
+    "memory": [
+      {
+        "t": 39.5,
+        "used": 3437574,
+        "total": 5481750
+      },
+      {
+        "t": 5028.400000000023,
+        "used": 4969801,
+        "total": 7727857
+      },
+      {
+        "t": 10041.79999999993,
+        "used": 6456991,
+        "total": 8526843
+      },
+      {
+        "t": 15028.5,
+        "used": 6529017,
+        "total": 9079657
+      },
+      {
+        "t": 20028.400000000023,
+        "used": 6941893,
+        "total": 9090537
+      },
+      {
+        "t": 25028.29999999993,
+        "used": 7184889,
+        "total": 9352685
+      },
+      {
+        "t": 28152.79999999993,
+        "used": 6676743,
+        "total": 9444351
+      },
+      {
+        "t": 30028.29999999993,
+        "used": 4444746,
+        "total": 7133402
+      },
+      {
+        "t": 35028.59999999998,
+        "used": 4838757,
+        "total": 5820029
+      },
+      {
+        "t": 40028.59999999998,
+        "used": 4557555,
+        "total": 5575983
+      },
+      {
+        "t": 45028.29999999993,
+        "used": 4976347,
+        "total": 5843179
+      },
+      {
+        "t": 50028.59999999998,
+        "used": 4592037,
+        "total": 5583281
+      },
+      {
+        "t": 55028.29999999993,
+        "used": 4949805,
+        "total": 5873921
+      },
+      {
+        "t": 60028.29999999993,
+        "used": 4788552,
+        "total": 5637548
+      },
+      {
+        "t": 65028.5,
+        "used": 4706232,
+        "total": 5609412
+      },
+      {
+        "t": 70028.40000000002,
+        "used": 5115035,
+        "total": 6139783
+      },
+      {
+        "t": 75028.5,
+        "used": 4980130,
+        "total": 5890766
+      },
+      {
+        "t": 76405.29999999993,
+        "used": 5081537,
+        "total": 5893493
+      },
+      {
+        "t": 80028.40000000002,
+        "used": 5400858,
+        "total": 6208994
+      },
+      {
+        "t": 85028.29999999993,
+        "used": 5313843,
+        "total": 6392691
+      }
+    ],
+    "longtasks": [
+      {
+        "start": 26912.599999999977,
+        "dur": 301,
+        "at": "#list",
+        "artificial": true,
+        "kind": "artificial"
+      }
+    ],
+    "shifts": [
+      {
+        "t": 12359.5,
+        "v": 0.2138888888888889,
+        "src": [
+          "div.dwrap",
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 13071.29999999993,
+        "v": 0.056388888888888884,
+        "src": [
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 13775.199999999953,
+        "v": 0.18135069444444443,
+        "src": [
+          "div.row.rule",
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 14509.400000000023,
+        "v": 0.047322222222222224,
+        "src": [
+          "aside.block.side",
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 15208.29999999993,
+        "v": 0.062278125,
+        "src": [
+          "div.row.rule",
+          "aside.block.side"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 17364.29999999993,
+        "v": 0.060225,
+        "src": [
+          "section#vehicles.block.plain"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 18092.199999999953,
+        "v": 0.06524375,
+        "src": [
+          "div.row.rule"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 18805.79999999993,
+        "v": 0.01723611111111111,
+        "src": [
+          "div.row.tiles"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 28858.5,
+        "v": 6.944662729899088e-05,
+        "src": [
+          "?"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 29312.900000000023,
+        "v": 0.00039877028995090064,
+        "src": [
+          "?",
+          "span.status.s-plan",
+          "span.status.s-plan"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 29768.5,
+        "v": 0.031024999999999997,
+        "src": [
+          "div.row.rule"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 30213.400000000023,
+        "v": 0.08407673611111112,
+        "src": [
+          "div.row",
+          "aside.block.side"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 32034.099999999977,
+        "v": 0.005170833333333334,
+        "src": [
+          "div.row.tiles"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 32481.5,
+        "v": 0.031024999999999997,
+        "src": [
+          "div.row.rule"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 33177.59999999998,
+        "v": 0.062278125,
+        "src": [
+          "div.row.picks",
+          "aside.block.side"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 34534.40000000002,
+        "v": 0.062278125,
+        "src": [
+          "div.row.rule",
+          "aside.block.side"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 36836.90000000002,
+        "v": 0.015664583333333332,
+        "src": [
+          "div.tbl",
+          "aside.block.side"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 38279.09999999998,
+        "v": 0.04007395833333333,
+        "src": [
+          "section#vehicles.block.plain"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 38734.09999999998,
+        "v": 0.031684027777777776,
+        "src": [
+          "section#vehicles.block.plain",
+          "div.row",
+          "div.row"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 39180.59999999998,
+        "v": 0.12402499999999998,
+        "src": [
+          "section#vehicles.block.plain",
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 39646.19999999995,
+        "v": 0.08533984375,
+        "src": [
+          "div.row",
+          "footer.site-footer",
+          "td"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 40333.79999999993,
+        "v": 0.012055555555555555,
+        "src": [
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 40783.79999999993,
+        "v": 0.012055555555555555,
+        "src": [
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 41257.40000000002,
+        "v": 0.056388888888888884,
+        "src": [
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 41947.5,
+        "v": 0.00243914794921875,
+        "src": [
+          "td",
+          "th",
+          "td.det"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 42388,
+        "v": 0.18135069444444443,
+        "src": [
+          "div.row.rule",
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 43087.29999999993,
+        "v": 0.0064592447916666665,
+        "src": [
+          "aside.block.side",
+          "div.row.rule",
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 43551.90000000002,
+        "v": 0.042388888888888886,
+        "src": [
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 44942.40000000002,
+        "v": 6.944662729899088e-05,
+        "src": [
+          "?"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 45394.79999999993,
+        "v": 0.00039877028995090064,
+        "src": [
+          "?",
+          "span.status.s-plan",
+          "span.status.s-plan"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 45845.19999999995,
+        "v": 0.031024999999999997,
+        "src": [
+          "div.row.rule"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 46296.40000000002,
+        "v": 0.08407673611111112,
+        "src": [
+          "div.row",
+          "aside.block.side"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 48116.5,
+        "v": 0.005170833333333334,
+        "src": [
+          "div.row.tiles"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 48566.29999999993,
+        "v": 0.031024999999999997,
+        "src": [
+          "div.row.rule"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 49264.90000000002,
+        "v": 0.062278125,
+        "src": [
+          "div.row.picks",
+          "aside.block.side"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 50620.69999999995,
+        "v": 0.062278125,
+        "src": [
+          "div.row.rule",
+          "aside.block.side"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 52918.09999999998,
+        "v": 0.015664583333333332,
+        "src": [
+          "div.tbl",
+          "aside.block.side"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 54360.59999999998,
+        "v": 0.04007395833333333,
+        "src": [
+          "section#vehicles.block.plain"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 54817.29999999993,
+        "v": 0.031684027777777776,
+        "src": [
+          "section#vehicles.block.plain",
+          "div.row",
+          "div.row"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 55262.69999999995,
+        "v": 0.12402499999999998,
+        "src": [
+          "section#vehicles.block.plain",
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 55727.59999999998,
+        "v": 0.08533984375,
+        "src": [
+          "div.row",
+          "footer.site-footer",
+          "td"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 56416,
+        "v": 0.012055555555555555,
+        "src": [
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 56866.09999999998,
+        "v": 0.012055555555555555,
+        "src": [
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 57332.59999999998,
+        "v": 0.056388888888888884,
+        "src": [
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 58469.79999999993,
+        "v": 0.18135069444444443,
+        "src": [
+          "div.row.rule",
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 59169.09999999998,
+        "v": 0.0064592447916666665,
+        "src": [
+          "aside.block.side",
+          "div.row.rule",
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 59633.59999999998,
+        "v": 0.042388888888888886,
+        "src": [
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 61022.5,
+        "v": 6.944662729899088e-05,
+        "src": [
+          "?"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 61475.5,
+        "v": 0.00039877028995090064,
+        "src": [
+          "?",
+          "span.status.s-plan",
+          "span.status.s-plan"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 61929.19999999995,
+        "v": 0.031024999999999997,
+        "src": [
+          "div.row.rule"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 62378.09999999998,
+        "v": 0.08407673611111112,
+        "src": [
+          "div.row",
+          "aside.block.side"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 64198.59999999998,
+        "v": 0.005170833333333334,
+        "src": [
+          "div.row.tiles"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 64649.79999999993,
+        "v": 0.031024999999999997,
+        "src": [
+          "div.row.rule"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 65349.59999999998,
+        "v": 0.062278125,
+        "src": [
+          "div.row.picks",
+          "aside.block.side"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 66701.40000000002,
+        "v": 0.062278125,
+        "src": [
+          "div.row.rule",
+          "aside.block.side"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 69002.90000000002,
+        "v": 0.015664583333333332,
+        "src": [
+          "div.tbl",
+          "aside.block.side"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 70446,
+        "v": 0.04007395833333333,
+        "src": [
+          "section#vehicles.block.plain"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 70901.29999999993,
+        "v": 0.031684027777777776,
+        "src": [
+          "section#vehicles.block.plain",
+          "div.row",
+          "div.row"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 71348.59999999998,
+        "v": 0.12402499999999998,
+        "src": [
+          "section#vehicles.block.plain",
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 71811.69999999995,
+        "v": 0.08533984375,
+        "src": [
+          "div.row",
+          "footer.site-footer",
+          "td"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 72501.29999999993,
+        "v": 0.012055555555555555,
+        "src": [
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 72952.09999999998,
+        "v": 0.012055555555555555,
+        "src": [
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 73418.90000000002,
+        "v": 0.056388888888888884,
+        "src": [
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 74555.79999999993,
+        "v": 0.18135069444444443,
+        "src": [
+          "div.row.rule",
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 75255.69999999995,
+        "v": 0.0064592447916666665,
+        "src": [
+          "aside.block.side",
+          "div.row.rule",
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      },
+      {
+        "t": 75719.59999999998,
+        "v": 0.042388888888888886,
+        "src": [
+          "footer.site-footer"
+        ],
+        "synthetic": true
+      }
+    ],
+    "renders": 133,
+    "fullRenders": 0,
+    "fullAt": null,
+    "mutated": [
+      4,
+      23,
+      18,
+      17,
+      30,
+      19,
+      19,
+      19,
+      19,
+      63,
+      63,
+      35,
+      35,
+      23,
+      6,
+      25,
+      18,
+      31,
+      29,
+      19,
+      41,
+      4,
+      6,
+      41,
+      37,
+      35,
+      15,
+      7,
+      4,
+      8,
+      50,
+      7,
+      7,
+      19,
+      60,
+      28,
+      5,
+      15,
+      14,
+      19,
+      28,
+      22,
+      36,
+      33,
+      18,
+      21,
+      16,
+      18,
+      22,
+      22,
+      7,
+      35,
+      35,
+      18,
+      31,
+      29,
+      19,
+      41,
+      4,
+      6,
+      41,
+      24,
+      1,
+      18,
+      35,
+      15,
+      7,
+      4,
+      8,
+      50,
+      7,
+      7,
+      19,
+      76,
+      28,
+      5,
+      15,
+      35,
+      35,
+      18,
+      31,
+      29,
+      19,
+      41,
+      4,
+      6,
+      41,
+      24,
+      1,
+      18,
+      35,
+      15,
+      7,
+      4,
+      8,
+      50,
+      7,
+      7,
+      19,
+      80,
+      28,
+      5,
+      15,
+      35,
+      35,
+      18,
+      31,
+      29,
+      19,
+      41,
+      4,
+      6,
+      41,
+      24,
+      1,
+      18,
+      35,
+      15,
+      7,
+      4,
+      8,
+      50,
+      7,
+      7,
+      19,
+      71,
+      28,
+      5,
+      15,
+      22,
+      1,
+      1,
+      22
+    ]
+  }
+}

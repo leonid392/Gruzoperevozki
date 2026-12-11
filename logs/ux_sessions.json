@@ -1,0 +1,9010 @@
+[
+ {
+  "id": "s-mx45g78i-04h5",
+  "respondent": "R0",
+  "pilot": true,
+  "started_at": "2026-12-01T03:40:45.858Z",
+  "finished_at": "2026-12-01T03:44:53.901Z",
+  "login": "petrov",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0",
+  "viewport": "1486x775",
+  "plan": [
+   "S1#1",
+   "S2#1",
+   "S3#1",
+   "S2#2",
+   "S4#1",
+   "S2#3",
+   "S5#1"
+  ],
+  "attempts": [
+   {
+    "order": 1,
+    "scenario": "S1",
+    "attempt": 1,
+    "title": "Поиск перевозки",
+    "limit_s": 180,
+    "started_at": "2026-12-01T03:41:06.378Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 8.1,
+    "clicks": 4,
+    "misclicks": 1,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 0,
+    "searches": 1,
+    "zero_searches": 0,
+    "search_successes": 1,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1149,
+      "type": "click",
+      "detail": "input[search_q]"
+     },
+     {
+      "t": 4302,
+      "type": "misclick",
+      "detail": "div[row] «Маршрут, номер или груз Статус»"
+     },
+     {
+      "t": 4305,
+      "type": "input",
+      "detail": "search_q"
+     },
+     {
+      "t": 4731,
+      "type": "click",
+      "detail": "button[search] «Найти»"
+     },
+     {
+      "t": 4841,
+      "type": "app",
+      "detail": "search_submit search"
+     },
+     {
+      "t": 4860,
+      "type": "search",
+      "detail": "«Оренбург» → 2 (цель найдена)"
+     },
+     {
+      "t": 7864,
+      "type": "click",
+      "detail": "a[card_open] «Открыть карточку»"
+     },
+     {
+      "t": 7969,
+      "type": "app",
+      "detail": "card_open 108"
+     },
+     {
+      "t": 7977,
+      "type": "app",
+      "detail": "page_open trip/108"
+     },
+     {
+      "t": 7978,
+      "type": "nav",
+      "detail": "#trip/108"
+     },
+     {
+      "t": 8054,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   },
+   {
+    "order": 2,
+    "scenario": "S2",
+    "attempt": 1,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T03:41:22.682Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 37.6,
+    "clicks": 13,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1433,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 1542,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 1545,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 1563,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 2272,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 4290,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 4294,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 8946,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 8950,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 11784,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 11785,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 13465,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 13467,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 20188,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 20193,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 28753,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 31275,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 31610,
+      "type": "app",
+      "detail": "trip_created 109"
+     },
+     {
+      "t": 31611,
+      "type": "app",
+      "detail": "page_open trip/109"
+     },
+     {
+      "t": 31611,
+      "type": "nav",
+      "detail": "#trip/109"
+     },
+     {
+      "t": 33035,
+      "type": "click",
+      "detail": "select[status_new] «Запланировано (текущий)В пути»"
+     },
+     {
+      "t": 33790,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 33892,
+      "type": "app",
+      "detail": "page_open trip/109/resources"
+     },
+     {
+      "t": 33892,
+      "type": "nav",
+      "detail": "#trip/109/resources"
+     },
+     {
+      "t": 33935,
+      "type": "app",
+      "detail": "resources_open 109"
+     },
+     {
+      "t": 35734,
+      "type": "click",
+      "detail": "button[driver] «Д. В. КузнецовСвободен · кат. »"
+     },
+     {
+      "t": 35837,
+      "type": "app",
+      "detail": "driver_select 4"
+     },
+     {
+      "t": 36240,
+      "type": "click",
+      "detail": "button[vehicle] «Volvo · Е321ЕЕ 02Свободен · 25»"
+     },
+     {
+      "t": 36330,
+      "type": "app",
+      "detail": "vehicle_select 4"
+     },
+     {
+      "t": 36330,
+      "type": "app",
+      "detail": "availability_check 109"
+     },
+     {
+      "t": 37162,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 37351,
+      "type": "app",
+      "detail": "assign 109"
+     },
+     {
+      "t": 37355,
+      "type": "app",
+      "detail": "page_open trip/109"
+     },
+     {
+      "t": 37356,
+      "type": "nav",
+      "detail": "#trip/109"
+     },
+     {
+      "t": 37634,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "109"
+   },
+   {
+    "order": 3,
+    "scenario": "S3",
+    "attempt": 1,
+    "title": "Статус рейса",
+    "limit_s": 180,
+    "started_at": "2026-12-01T03:42:04.787Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 10.5,
+    "clicks": 4,
+    "misclicks": 1,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 2196,
+      "type": "misclick",
+      "detail": "div[userbox] «П. П. Петров · Логист»"
+     },
+     {
+      "t": 7453,
+      "type": "click",
+      "detail": "a[card_open] «Открыть карточку»"
+     },
+     {
+      "t": 7568,
+      "type": "app",
+      "detail": "card_open 104"
+     },
+     {
+      "t": 7573,
+      "type": "app",
+      "detail": "page_open trip/104"
+     },
+     {
+      "t": 7576,
+      "type": "nav",
+      "detail": "#trip/104"
+     },
+     {
+      "t": 9311,
+      "type": "click",
+      "detail": "select[status_new] «В пути (текущий)ЗадержкаВыполн»"
+     },
+     {
+      "t": 10066,
+      "type": "app",
+      "detail": "status_select 104"
+     },
+     {
+      "t": 10410,
+      "type": "click",
+      "detail": "button[status_save] «Изменить статус»"
+     },
+     {
+      "t": 10526,
+      "type": "app",
+      "detail": "status_change 104 → done"
+     },
+     {
+      "t": 10544,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": true,
+    "created_ids": ""
+   },
+   {
+    "order": 4,
+    "scenario": "S2",
+    "attempt": 2,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T03:42:19.062Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 31.9,
+    "clicks": 14,
+    "misclicks": 1,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 2708,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 2837,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 2838,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 2842,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 3792,
+      "type": "click",
+      "detail": "label[field] «Пункт отправления»"
+     },
+     {
+      "t": 4112,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 7758,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 7760,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 10129,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 10133,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 12715,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 12721,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 14551,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 14555,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 21977,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 21980,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 27049,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 27051,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 27208,
+      "type": "app",
+      "detail": "trip_created 110"
+     },
+     {
+      "t": 27210,
+      "type": "app",
+      "detail": "page_open trip/110"
+     },
+     {
+      "t": 27212,
+      "type": "nav",
+      "detail": "#trip/110"
+     },
+     {
+      "t": 29074,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 29206,
+      "type": "app",
+      "detail": "page_open trip/110/resources"
+     },
+     {
+      "t": 29206,
+      "type": "nav",
+      "detail": "#trip/110/resources"
+     },
+     {
+      "t": 29258,
+      "type": "app",
+      "detail": "resources_open 110"
+     },
+     {
+      "t": 30241,
+      "type": "click",
+      "detail": "button[driver] «Д. В. КузнецовСвободен · кат. »"
+     },
+     {
+      "t": 30330,
+      "type": "app",
+      "detail": "driver_select 4"
+     },
+     {
+      "t": 30650,
+      "type": "click",
+      "detail": "button[vehicle] «Volvo · Е321ЕЕ 02Свободен · 25»"
+     },
+     {
+      "t": 30730,
+      "type": "app",
+      "detail": "vehicle_select 4"
+     },
+     {
+      "t": 30731,
+      "type": "app",
+      "detail": "availability_check 110"
+     },
+     {
+      "t": 31192,
+      "type": "misclick",
+      "detail": "main[screen] «Назначение ресурсовПеревозка №»"
+     },
+     {
+      "t": 31512,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 31682,
+      "type": "app",
+      "detail": "assign 110"
+     },
+     {
+      "t": 31684,
+      "type": "app",
+      "detail": "page_open trip/110"
+     },
+     {
+      "t": 31685,
+      "type": "nav",
+      "detail": "#trip/110"
+     },
+     {
+      "t": 31858,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "110"
+   },
+   {
+    "order": 5,
+    "scenario": "S4",
+    "attempt": 1,
+    "title": "Статистика",
+    "limit_s": 240,
+    "started_at": "2026-12-01T03:42:57.584Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 17.4,
+    "clicks": 6,
+    "misclicks": 1,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 2,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 1,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "4",
+    "correct": 4,
+    "note": "ответ 4, верно 4",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1476,
+      "type": "click",
+      "detail": "a[reports] «Отчёты»"
+     },
+     {
+      "t": 1605,
+      "type": "app",
+      "detail": "page_open reports"
+     },
+     {
+      "t": 1621,
+      "type": "nav",
+      "detail": "#reports"
+     },
+     {
+      "t": 2108,
+      "type": "click",
+      "detail": "a[stats] «Статистика»"
+     },
+     {
+      "t": 2194,
+      "type": "app",
+      "detail": "page_open stats"
+     },
+     {
+      "t": 2200,
+      "type": "nav",
+      "detail": "#stats"
+     },
+     {
+      "t": 4213,
+      "type": "click",
+      "detail": "input[st_to]"
+     },
+     {
+      "t": 4787,
+      "type": "click",
+      "detail": "input[st_to]"
+     },
+     {
+      "t": 11110,
+      "type": "misclick",
+      "detail": "div[row] «Начало периодаКонец периодаПок»"
+     },
+     {
+      "t": 11112,
+      "type": "date",
+      "detail": "st_to вручную"
+     },
+     {
+      "t": 11797,
+      "type": "click",
+      "detail": "button[stats_show] «Показать»"
+     },
+     {
+      "t": 12017,
+      "type": "app",
+      "detail": "stats 2026-11-01..2026-11-30 total=7"
+     },
+     {
+      "t": 17429,
+      "type": "end",
+      "detail": "success · ответ 4, верно 4"
+     },
+     {
+      "t": 17433,
+      "type": "app",
+      "detail": "stats 2026-11-01..2026-11-30 total=7"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   },
+   {
+    "order": 6,
+    "scenario": "S2",
+    "attempt": 3,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T03:43:18.289Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 27.1,
+    "clicks": 12,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 851,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 971,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 972,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 983,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 1474,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 2711,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 2713,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 7512,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 7515,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 10093,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 10097,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 11789,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 11791,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 17236,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 17237,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 22323,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 22326,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 22472,
+      "type": "app",
+      "detail": "trip_created 111"
+     },
+     {
+      "t": 22473,
+      "type": "app",
+      "detail": "page_open trip/111"
+     },
+     {
+      "t": 22476,
+      "type": "nav",
+      "detail": "#trip/111"
+     },
+     {
+      "t": 24005,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 24116,
+      "type": "app",
+      "detail": "page_open trip/111/resources"
+     },
+     {
+      "t": 24118,
+      "type": "nav",
+      "detail": "#trip/111/resources"
+     },
+     {
+      "t": 24164,
+      "type": "app",
+      "detail": "resources_open 111"
+     },
+     {
+      "t": 25831,
+      "type": "click",
+      "detail": "button[driver] «И. И. ИвановСвободен · кат. C,»"
+     },
+     {
+      "t": 25929,
+      "type": "app",
+      "detail": "driver_select 1"
+     },
+     {
+      "t": 26392,
+      "type": "click",
+      "detail": "button[vehicle] «Volvo · Е321ЕЕ 02Свободен · 25»"
+     },
+     {
+      "t": 26466,
+      "type": "app",
+      "detail": "vehicle_select 4"
+     },
+     {
+      "t": 26466,
+      "type": "app",
+      "detail": "availability_check 111"
+     },
+     {
+      "t": 26871,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 27022,
+      "type": "app",
+      "detail": "assign 111"
+     },
+     {
+      "t": 27024,
+      "type": "app",
+      "detail": "page_open trip/111"
+     },
+     {
+      "t": 27027,
+      "type": "nav",
+      "detail": "#trip/111"
+     },
+     {
+      "t": 27089,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "111"
+   },
+   {
+    "order": 7,
+    "scenario": "S5",
+    "attempt": 1,
+    "title": "Отчёт",
+    "limit_s": 300,
+    "started_at": "2026-12-01T03:43:55.313Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 13.8,
+    "clicks": 6,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 2,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 1,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 855,
+      "type": "click",
+      "detail": "a[reports] «Отчёты»"
+     },
+     {
+      "t": 951,
+      "type": "app",
+      "detail": "page_open reports"
+     },
+     {
+      "t": 977,
+      "type": "nav",
+      "detail": "#reports"
+     },
+     {
+      "t": 1747,
+      "type": "click",
+      "detail": "input[rep_from]"
+     },
+     {
+      "t": 2249,
+      "type": "click",
+      "detail": "input[rep_to]"
+     },
+     {
+      "t": 10073,
+      "type": "click",
+      "detail": "label[check] «Количество перевозок»"
+     },
+     {
+      "t": 10075,
+      "type": "date",
+      "detail": "rep_to вручную"
+     },
+     {
+      "t": 10158,
+      "type": "app",
+      "detail": "report_indicator_toggle count"
+     },
+     {
+      "t": 10672,
+      "type": "click",
+      "detail": "button[report_generate] «Сформировать»"
+     },
+     {
+      "t": 10805,
+      "type": "app",
+      "detail": "page_open report"
+     },
+     {
+      "t": 10808,
+      "type": "nav",
+      "detail": "#report"
+     },
+     {
+      "t": 13644,
+      "type": "click",
+      "detail": "button[report_save] «Сохранить»"
+     },
+     {
+      "t": 13737,
+      "type": "app",
+      "detail": "report_save 2026-11-01..2026-11-30"
+     },
+     {
+      "t": 13805,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   }
+  ],
+  "survey": {
+   "sus": [
+    5,
+    1,
+    5,
+    1,
+    5,
+    1,
+    5,
+    1,
+    5,
+    1
+   ],
+   "umux": [
+    7,
+    7
+   ],
+   "nps": 10,
+   "ces": 2,
+   "csat": 5,
+   "likert": [
+    5,
+    5,
+    5
+   ],
+   "comment": ""
+  }
+ },
+ {
+  "id": "s-mx45mjdo-9rdt",
+  "respondent": "R1",
+  "pilot": false,
+  "started_at": "2026-12-01T03:45:41.532Z",
+  "finished_at": "2026-12-01T03:51:27.519Z",
+  "login": "petrov",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0",
+  "viewport": "1486x775",
+  "plan": [
+   "S1#1",
+   "S2#1",
+   "S3#1",
+   "S2#2",
+   "S4#1",
+   "S2#3",
+   "S5#1"
+  ],
+  "attempts": [
+   {
+    "order": 1,
+    "scenario": "S1",
+    "attempt": 1,
+    "title": "Поиск перевозки",
+    "limit_s": 180,
+    "started_at": "2026-12-01T03:46:04.411Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 2.3,
+    "clicks": 1,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1759,
+      "type": "click",
+      "detail": "a[card_open] «Открыть карточку»"
+     },
+     {
+      "t": 1981,
+      "type": "app",
+      "detail": "card_open 108"
+     },
+     {
+      "t": 1986,
+      "type": "app",
+      "detail": "page_open trip/108"
+     },
+     {
+      "t": 1989,
+      "type": "nav",
+      "detail": "#trip/108"
+     },
+     {
+      "t": 2271,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   },
+   {
+    "order": 2,
+    "scenario": "S2",
+    "attempt": 1,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T03:46:27.883Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 42.2,
+    "clicks": 13,
+    "misclicks": 1,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 5,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 4361,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 4428,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 4431,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 4446,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 5231,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 7460,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 7462,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 11281,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 11284,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 14087,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 14088,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 15801,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 15804,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 25215,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 25219,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 31782,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 31785,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 31932,
+      "type": "app",
+      "detail": "trip_created 109"
+     },
+     {
+      "t": 31933,
+      "type": "app",
+      "detail": "page_open trip/109"
+     },
+     {
+      "t": 31934,
+      "type": "nav",
+      "detail": "#trip/109"
+     },
+     {
+      "t": 37832,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 37903,
+      "type": "app",
+      "detail": "page_open trip/109/resources"
+     },
+     {
+      "t": 37904,
+      "type": "nav",
+      "detail": "#trip/109/resources"
+     },
+     {
+      "t": 37945,
+      "type": "app",
+      "detail": "resources_open 109"
+     },
+     {
+      "t": 39734,
+      "type": "click",
+      "detail": "button[driver] «Д. В. КузнецовСвободен · кат. »"
+     },
+     {
+      "t": 39813,
+      "type": "app",
+      "detail": "driver_select 4"
+     },
+     {
+      "t": 40635,
+      "type": "misclick",
+      "detail": "section[block] «Выбор водителя и транспорта Во»"
+     },
+     {
+      "t": 40994,
+      "type": "click",
+      "detail": "button[vehicle] «КамАЗ · А123АА 02Свободен · 15»"
+     },
+     {
+      "t": 41071,
+      "type": "app",
+      "detail": "vehicle_select 1"
+     },
+     {
+      "t": 41072,
+      "type": "app",
+      "detail": "availability_check 109"
+     },
+     {
+      "t": 41932,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 42098,
+      "type": "app",
+      "detail": "assign 109"
+     },
+     {
+      "t": 42100,
+      "type": "app",
+      "detail": "page_open trip/109"
+     },
+     {
+      "t": 42100,
+      "type": "nav",
+      "detail": "#trip/109"
+     },
+     {
+      "t": 42167,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "109"
+   },
+   {
+    "order": 3,
+    "scenario": "S3",
+    "attempt": 1,
+    "title": "Статус рейса",
+    "limit_s": 180,
+    "started_at": "2026-12-01T03:47:21.581Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 10,
+    "clicks": 4,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 4132,
+      "type": "click",
+      "detail": "a[card_open] «Открыть карточку»"
+     },
+     {
+      "t": 4203,
+      "type": "app",
+      "detail": "card_open 104"
+     },
+     {
+      "t": 4209,
+      "type": "app",
+      "detail": "page_open trip/104"
+     },
+     {
+      "t": 4211,
+      "type": "nav",
+      "detail": "#trip/104"
+     },
+     {
+      "t": 7296,
+      "type": "click",
+      "detail": "label[field] «Текущий статусВ пути (текущий)»"
+     },
+     {
+      "t": 7790,
+      "type": "click",
+      "detail": "select[status_new] «В пути (текущий)ЗадержкаВыполн»"
+     },
+     {
+      "t": 9048,
+      "type": "app",
+      "detail": "status_select 104"
+     },
+     {
+      "t": 9699,
+      "type": "click",
+      "detail": "button[status_save] «Изменить статус»"
+     },
+     {
+      "t": 9840,
+      "type": "app",
+      "detail": "status_change 104 → done"
+     },
+     {
+      "t": 10036,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": true,
+    "created_ids": ""
+   },
+   {
+    "order": 4,
+    "scenario": "S2",
+    "attempt": 2,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T03:47:44.206Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 42.6,
+    "clicks": 15,
+    "misclicks": 3,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 6,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 1,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1489,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 1553,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 1555,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 1567,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 2348,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 6132,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 6133,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 9707,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 9708,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 12905,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 12907,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 14991,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 14992,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 26502,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 26508,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 36128,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 36131,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 36295,
+      "type": "app",
+      "detail": "trip_created 110"
+     },
+     {
+      "t": 36297,
+      "type": "app",
+      "detail": "page_open trip/110"
+     },
+     {
+      "t": 36299,
+      "type": "nav",
+      "detail": "#trip/110"
+     },
+     {
+      "t": 38300,
+      "type": "misclick",
+      "detail": "aside[block] «Водитель и транспортВодительне»"
+     },
+     {
+      "t": 38648,
+      "type": "misclick",
+      "detail": "div[row] «Текущий статусЗапланировано (т»"
+     },
+     {
+      "t": 39007,
+      "type": "misclick",
+      "detail": "aside[block] «Водитель и транспортВодительне»"
+     },
+     {
+      "t": 39302,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 39415,
+      "type": "app",
+      "detail": "page_open trip/110/resources"
+     },
+     {
+      "t": 39417,
+      "type": "nav",
+      "detail": "#trip/110/resources"
+     },
+     {
+      "t": 39462,
+      "type": "app",
+      "detail": "resources_open 110"
+     },
+     {
+      "t": 40487,
+      "type": "click",
+      "detail": "button[driver] «Д. В. КузнецовСвободен · кат. »"
+     },
+     {
+      "t": 40569,
+      "type": "app",
+      "detail": "driver_select 4"
+     },
+     {
+      "t": 40897,
+      "type": "click",
+      "detail": "button[vehicle] «Volvo · Е321ЕЕ 02Свободен · 25»"
+     },
+     {
+      "t": 40990,
+      "type": "app",
+      "detail": "vehicle_select 4"
+     },
+     {
+      "t": 40990,
+      "type": "app",
+      "detail": "availability_check 110"
+     },
+     {
+      "t": 42460,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 42558,
+      "type": "app",
+      "detail": "assign 110"
+     },
+     {
+      "t": 42559,
+      "type": "app",
+      "detail": "page_open trip/110"
+     },
+     {
+      "t": 42559,
+      "type": "nav",
+      "detail": "#trip/110"
+     },
+     {
+      "t": 42633,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "110"
+   },
+   {
+    "order": 5,
+    "scenario": "S4",
+    "attempt": 1,
+    "title": "Статистика",
+    "limit_s": 240,
+    "started_at": "2026-12-01T03:48:37.427Z",
+    "result": "fail",
+    "score": 0,
+    "time_s": 11.5,
+    "clicks": 6,
+    "misclicks": 1,
+    "errors": 1,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 6,
+    "calendar_used": 1,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "7",
+    "correct": 4,
+    "note": "ответ 7, верно 4",
+    "error_list": [
+     "wrong_answer:7"
+    ],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1003,
+      "type": "click",
+      "detail": "a[stats] «Статистика»"
+     },
+     {
+      "t": 1083,
+      "type": "app",
+      "detail": "page_open stats"
+     },
+     {
+      "t": 1100,
+      "type": "nav",
+      "detail": "#stats"
+     },
+     {
+      "t": 3823,
+      "type": "click",
+      "detail": "button[calbtn]"
+     },
+     {
+      "t": 3886,
+      "type": "app",
+      "detail": "calendar_open st_to"
+     },
+     {
+      "t": 5325,
+      "type": "click",
+      "detail": "button «‹»"
+     },
+     {
+      "t": 6773,
+      "type": "misclick",
+      "detail": "div[cal-grid] «ПнВтСрЧтПтСбВс1234567891011121»"
+     },
+     {
+      "t": 7208,
+      "type": "click",
+      "detail": "button[30] «30»"
+     },
+     {
+      "t": 7286,
+      "type": "date",
+      "detail": "st_to календарь"
+     },
+     {
+      "t": 8208,
+      "type": "click",
+      "detail": "button[stats_show] «Показать»"
+     },
+     {
+      "t": 8398,
+      "type": "app",
+      "detail": "stats 2026-11-01..2026-11-30 total=7"
+     },
+     {
+      "t": 11519,
+      "type": "app",
+      "detail": "stats 2026-11-01..2026-11-30 total=7"
+     },
+     {
+      "t": 11520,
+      "type": "error",
+      "detail": "wrong_answer:7"
+     },
+     {
+      "t": 11520,
+      "type": "end",
+      "detail": "fail · ответ 7, верно 4"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   },
+   {
+    "order": 6,
+    "scenario": "S2",
+    "attempt": 3,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T03:49:05.651Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 44.8,
+    "clicks": 16,
+    "misclicks": 1,
+    "errors": 1,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 3,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [
+     "trip_create_check:dep"
+    ],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1488,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 1593,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 1595,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 1607,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 3223,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 6340,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 6343,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 12541,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 12544,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 16782,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 16783,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 18743,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 18745,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 22208,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 22210,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 32759,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 32762,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 32815,
+      "type": "app",
+      "detail": "trip_create_check new FAIL"
+     },
+     {
+      "t": 32816,
+      "type": "error",
+      "detail": "trip_create_check:dep"
+     },
+     {
+      "t": 36191,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 36933,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 39958,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 39962,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 40062,
+      "type": "app",
+      "detail": "trip_created 111"
+     },
+     {
+      "t": 40063,
+      "type": "app",
+      "detail": "page_open trip/111"
+     },
+     {
+      "t": 40064,
+      "type": "nav",
+      "detail": "#trip/111"
+     },
+     {
+      "t": 41651,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 41729,
+      "type": "app",
+      "detail": "page_open trip/111/resources"
+     },
+     {
+      "t": 41731,
+      "type": "nav",
+      "detail": "#trip/111/resources"
+     },
+     {
+      "t": 41776,
+      "type": "app",
+      "detail": "resources_open 111"
+     },
+     {
+      "t": 43204,
+      "type": "click",
+      "detail": "button[driver] «Д. В. КузнецовСвободен · кат. »"
+     },
+     {
+      "t": 43272,
+      "type": "app",
+      "detail": "driver_select 4"
+     },
+     {
+      "t": 43533,
+      "type": "misclick",
+      "detail": "div[row] «ТранспортVolvo · Е321ЕЕ 02Своб»"
+     },
+     {
+      "t": 43788,
+      "type": "click",
+      "detail": "button[vehicle] «Volvo · Е321ЕЕ 02Свободен · 25»"
+     },
+     {
+      "t": 43905,
+      "type": "app",
+      "detail": "vehicle_select 4"
+     },
+     {
+      "t": 43906,
+      "type": "app",
+      "detail": "availability_check 111"
+     },
+     {
+      "t": 44466,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 44620,
+      "type": "app",
+      "detail": "assign 111"
+     },
+     {
+      "t": 44623,
+      "type": "app",
+      "detail": "page_open trip/111"
+     },
+     {
+      "t": 44625,
+      "type": "nav",
+      "detail": "#trip/111"
+     },
+     {
+      "t": 44767,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "111"
+   },
+   {
+    "order": 7,
+    "scenario": "S5",
+    "attempt": 1,
+    "title": "Отчёт",
+    "limit_s": 300,
+    "started_at": "2026-12-01T03:50:04.653Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 9.3,
+    "clicks": 7,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 2,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 1,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 1,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 787,
+      "type": "click",
+      "detail": "a[reports] «Отчёты»"
+     },
+     {
+      "t": 871,
+      "type": "app",
+      "detail": "page_open reports"
+     },
+     {
+      "t": 886,
+      "type": "nav",
+      "detail": "#reports"
+     },
+     {
+      "t": 2191,
+      "type": "click",
+      "detail": "button[calbtn]"
+     },
+     {
+      "t": 2301,
+      "type": "app",
+      "detail": "calendar_open rep_to"
+     },
+     {
+      "t": 2870,
+      "type": "click",
+      "detail": "button «‹»"
+     },
+     {
+      "t": 4008,
+      "type": "click",
+      "detail": "button[30] «30»"
+     },
+     {
+      "t": 4058,
+      "type": "date",
+      "detail": "rep_to календарь"
+     },
+     {
+      "t": 6296,
+      "type": "click",
+      "detail": "label[check] «Количество перевозок»"
+     },
+     {
+      "t": 6361,
+      "type": "app",
+      "detail": "report_indicator_toggle count"
+     },
+     {
+      "t": 7233,
+      "type": "click",
+      "detail": "button[report_generate] «Сформировать»"
+     },
+     {
+      "t": 7326,
+      "type": "app",
+      "detail": "page_open report"
+     },
+     {
+      "t": 7328,
+      "type": "nav",
+      "detail": "#report"
+     },
+     {
+      "t": 9053,
+      "type": "click",
+      "detail": "button[report_save] «Сохранить»"
+     },
+     {
+      "t": 9139,
+      "type": "app",
+      "detail": "report_save 2026-11-01..2026-11-30"
+     },
+     {
+      "t": 9292,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   }
+  ],
+  "survey": {
+   "sus": [
+    5,
+    1,
+    5,
+    2,
+    4,
+    1,
+    4,
+    1,
+    4,
+    1
+   ],
+   "umux": [
+    6,
+    6
+   ],
+   "nps": 8,
+   "ces": 2,
+   "csat": 5,
+   "likert": [
+    5,
+    3,
+    5
+   ],
+   "comment": "Все очень классно, но задания тяжелые"
+  }
+ },
+ {
+  "id": "s-mx4654ey-wpzw",
+  "respondent": "R2",
+  "pilot": false,
+  "started_at": "2026-12-01T04:00:08.602Z",
+  "finished_at": "2026-12-01T04:06:54.475Z",
+  "login": "petrov",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0",
+  "viewport": "1486x775",
+  "plan": [
+   "S1#1",
+   "S2#1",
+   "S3#1",
+   "S2#2",
+   "S4#1",
+   "S2#3",
+   "S5#1"
+  ],
+  "attempts": [
+   {
+    "order": 1,
+    "scenario": "S1",
+    "attempt": 1,
+    "title": "Поиск перевозки",
+    "limit_s": 180,
+    "started_at": "2026-12-01T04:00:18.226Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 8.8,
+    "clicks": 2,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1642,
+      "type": "click",
+      "detail": "input[search_q]"
+     },
+     {
+      "t": 8436,
+      "type": "click",
+      "detail": "a[card_open] «Открыть карточку»"
+     },
+     {
+      "t": 8574,
+      "type": "app",
+      "detail": "card_open 108"
+     },
+     {
+      "t": 8584,
+      "type": "app",
+      "detail": "page_open trip/108"
+     },
+     {
+      "t": 8586,
+      "type": "nav",
+      "detail": "#trip/108"
+     },
+     {
+      "t": 8786,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   },
+   {
+    "order": 2,
+    "scenario": "S2",
+    "attempt": 1,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T04:00:32.862Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 69,
+    "clicks": 17,
+    "misclicks": 2,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 6,
+    "calendar_used": 0,
+    "dates_typed": 3,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 3920,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 3985,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 3987,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 3997,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 4648,
+      "type": "misclick",
+      "detail": "div[row] «Пункт отправленияПункт назначе»"
+     },
+     {
+      "t": 5290,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 7728,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 7730,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 10791,
+      "type": "misclick",
+      "detail": "div[row] «Пункт отправленияПункт назначе»"
+     },
+     {
+      "t": 10792,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 11794,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 16885,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 16886,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 20335,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 20337,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 35160,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 35163,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 36708,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 37672,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 42837,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 42839,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 57143,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 57144,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 57386,
+      "type": "app",
+      "detail": "trip_created 109"
+     },
+     {
+      "t": 57387,
+      "type": "app",
+      "detail": "page_open trip/109"
+     },
+     {
+      "t": 57388,
+      "type": "nav",
+      "detail": "#trip/109"
+     },
+     {
+      "t": 62353,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 62411,
+      "type": "app",
+      "detail": "page_open trip/109/resources"
+     },
+     {
+      "t": 62413,
+      "type": "nav",
+      "detail": "#trip/109/resources"
+     },
+     {
+      "t": 62466,
+      "type": "app",
+      "detail": "resources_open 109"
+     },
+     {
+      "t": 65668,
+      "type": "click",
+      "detail": "button[driver] «П. Н. ОрловСвободен · кат. C, »"
+     },
+     {
+      "t": 65770,
+      "type": "app",
+      "detail": "driver_select 2"
+     },
+     {
+      "t": 66354,
+      "type": "click",
+      "detail": "button[vehicle] «КамАЗ · А123АА 02Свободен · 15»"
+     },
+     {
+      "t": 66448,
+      "type": "app",
+      "detail": "vehicle_select 1"
+     },
+     {
+      "t": 66449,
+      "type": "app",
+      "detail": "availability_check 109"
+     },
+     {
+      "t": 68606,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 68714,
+      "type": "app",
+      "detail": "assign 109"
+     },
+     {
+      "t": 68715,
+      "type": "app",
+      "detail": "page_open trip/109"
+     },
+     {
+      "t": 68715,
+      "type": "nav",
+      "detail": "#trip/109"
+     },
+     {
+      "t": 68987,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "109"
+   },
+   {
+    "order": 3,
+    "scenario": "S3",
+    "attempt": 1,
+    "title": "Статус рейса",
+    "limit_s": 180,
+    "started_at": "2026-12-01T04:01:49.304Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 13.8,
+    "clicks": 5,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 0,
+    "searches": 1,
+    "zero_searches": 0,
+    "search_successes": 1,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1816,
+      "type": "click",
+      "detail": "input[search_q]"
+     },
+     {
+      "t": 4311,
+      "type": "click",
+      "detail": "button[search] «Найти»"
+     },
+     {
+      "t": 4313,
+      "type": "input",
+      "detail": "search_q"
+     },
+     {
+      "t": 4408,
+      "type": "app",
+      "detail": "search_submit search"
+     },
+     {
+      "t": 4429,
+      "type": "search",
+      "detail": "«104» → 1 (цель найдена)"
+     },
+     {
+      "t": 6995,
+      "type": "click",
+      "detail": "a[card_open] «Открыть карточку»"
+     },
+     {
+      "t": 7098,
+      "type": "app",
+      "detail": "card_open 104"
+     },
+     {
+      "t": 7101,
+      "type": "app",
+      "detail": "page_open trip/104"
+     },
+     {
+      "t": 7103,
+      "type": "nav",
+      "detail": "#trip/104"
+     },
+     {
+      "t": 9711,
+      "type": "click",
+      "detail": "select[status_new] «В пути (текущий)ЗадержкаВыполн»"
+     },
+     {
+      "t": 11666,
+      "type": "app",
+      "detail": "status_select 104"
+     },
+     {
+      "t": 13505,
+      "type": "click",
+      "detail": "button[status_save] «Изменить статус»"
+     },
+     {
+      "t": 13678,
+      "type": "app",
+      "detail": "status_change 104 → done"
+     },
+     {
+      "t": 13810,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": true,
+    "created_ids": ""
+   },
+   {
+    "order": 4,
+    "scenario": "S2",
+    "attempt": 2,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T04:02:06.497Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 44.9,
+    "clicks": 12,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 6,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 2416,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 2474,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 2478,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 2497,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 3982,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 7793,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 7796,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 13448,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 13448,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 16664,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 16666,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 19482,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 19485,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 25852,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 25855,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 37688,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 37691,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 37857,
+      "type": "app",
+      "detail": "trip_created 110"
+     },
+     {
+      "t": 37858,
+      "type": "app",
+      "detail": "page_open trip/110"
+     },
+     {
+      "t": 37859,
+      "type": "nav",
+      "detail": "#trip/110"
+     },
+     {
+      "t": 40975,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 41082,
+      "type": "app",
+      "detail": "page_open trip/110/resources"
+     },
+     {
+      "t": 41085,
+      "type": "nav",
+      "detail": "#trip/110/resources"
+     },
+     {
+      "t": 41130,
+      "type": "app",
+      "detail": "resources_open 110"
+     },
+     {
+      "t": 42305,
+      "type": "click",
+      "detail": "button[driver] «П. Н. ОрловСвободен · кат. C, »"
+     },
+     {
+      "t": 42369,
+      "type": "app",
+      "detail": "driver_select 2"
+     },
+     {
+      "t": 42872,
+      "type": "click",
+      "detail": "button[vehicle] «КамАЗ · А123АА 02Свободен · 15»"
+     },
+     {
+      "t": 42934,
+      "type": "app",
+      "detail": "vehicle_select 1"
+     },
+     {
+      "t": 42934,
+      "type": "app",
+      "detail": "availability_check 110"
+     },
+     {
+      "t": 44535,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 44685,
+      "type": "app",
+      "detail": "assign 110"
+     },
+     {
+      "t": 44688,
+      "type": "app",
+      "detail": "page_open trip/110"
+     },
+     {
+      "t": 44689,
+      "type": "nav",
+      "detail": "#trip/110"
+     },
+     {
+      "t": 44888,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "110"
+   },
+   {
+    "order": 5,
+    "scenario": "S4",
+    "attempt": 1,
+    "title": "Статистика",
+    "limit_s": 240,
+    "started_at": "2026-12-01T04:02:55.926Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 17.1,
+    "clicks": 5,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 1,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "4",
+    "correct": 4,
+    "note": "ответ 4, верно 4",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1627,
+      "type": "click",
+      "detail": "a[stats] «Статистика»"
+     },
+     {
+      "t": 1725,
+      "type": "app",
+      "detail": "page_open stats"
+     },
+     {
+      "t": 1738,
+      "type": "nav",
+      "detail": "#stats"
+     },
+     {
+      "t": 4437,
+      "type": "click",
+      "detail": "button[calbtn]"
+     },
+     {
+      "t": 4595,
+      "type": "app",
+      "detail": "calendar_open st_to"
+     },
+     {
+      "t": 6038,
+      "type": "click",
+      "detail": "button «‹»"
+     },
+     {
+      "t": 8846,
+      "type": "click",
+      "detail": "button[30] «30»"
+     },
+     {
+      "t": 8965,
+      "type": "date",
+      "detail": "st_to календарь"
+     },
+     {
+      "t": 10220,
+      "type": "click",
+      "detail": "button[stats_show] «Показать»"
+     },
+     {
+      "t": 10405,
+      "type": "app",
+      "detail": "stats 2026-11-01..2026-11-30 total=7"
+     },
+     {
+      "t": 17167,
+      "type": "app",
+      "detail": "stats 2026-11-01..2026-11-30 total=7"
+     },
+     {
+      "t": 17170,
+      "type": "end",
+      "detail": "success · ответ 4, верно 4"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   },
+   {
+    "order": 6,
+    "scenario": "S2",
+    "attempt": 3,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T04:03:17.536Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 35.4,
+    "clicks": 12,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 6,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1141,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 1220,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 1221,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 1227,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 1900,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 4229,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 4232,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 9768,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 9772,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 15220,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 15224,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 17351,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 17354,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 23157,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 23161,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 29540,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 29543,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 29713,
+      "type": "app",
+      "detail": "trip_created 111"
+     },
+     {
+      "t": 29714,
+      "type": "app",
+      "detail": "page_open trip/111"
+     },
+     {
+      "t": 29714,
+      "type": "nav",
+      "detail": "#trip/111"
+     },
+     {
+      "t": 31447,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 31513,
+      "type": "app",
+      "detail": "page_open trip/111/resources"
+     },
+     {
+      "t": 31515,
+      "type": "nav",
+      "detail": "#trip/111/resources"
+     },
+     {
+      "t": 31564,
+      "type": "app",
+      "detail": "resources_open 111"
+     },
+     {
+      "t": 32195,
+      "type": "click",
+      "detail": "button[driver] «П. Н. ОрловСвободен · кат. C, »"
+     },
+     {
+      "t": 32262,
+      "type": "app",
+      "detail": "driver_select 2"
+     },
+     {
+      "t": 32789,
+      "type": "click",
+      "detail": "button[vehicle] «МАЗ · В456ВВ 02Свободен · 20 т»"
+     },
+     {
+      "t": 32855,
+      "type": "app",
+      "detail": "vehicle_select 2"
+     },
+     {
+      "t": 32855,
+      "type": "app",
+      "detail": "availability_check 111"
+     },
+     {
+      "t": 35135,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 35297,
+      "type": "app",
+      "detail": "assign 111"
+     },
+     {
+      "t": 35300,
+      "type": "app",
+      "detail": "page_open trip/111"
+     },
+     {
+      "t": 35302,
+      "type": "nav",
+      "detail": "#trip/111"
+     },
+     {
+      "t": 35361,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "111"
+   },
+   {
+    "order": 7,
+    "scenario": "S5",
+    "attempt": 1,
+    "title": "Отчёт",
+    "limit_s": 300,
+    "started_at": "2026-12-01T04:03:59.666Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 15,
+    "clicks": 7,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 2,
+    "assists": 0,
+    "seq": 6,
+    "calendar_used": 1,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 3266,
+      "type": "click",
+      "detail": "a[reports] «Отчёты»"
+     },
+     {
+      "t": 3368,
+      "type": "app",
+      "detail": "page_open reports"
+     },
+     {
+      "t": 3377,
+      "type": "nav",
+      "detail": "#reports"
+     },
+     {
+      "t": 6257,
+      "type": "click",
+      "detail": "button[calbtn]"
+     },
+     {
+      "t": 6330,
+      "type": "app",
+      "detail": "calendar_open rep_to"
+     },
+     {
+      "t": 7281,
+      "type": "click",
+      "detail": "button «‹»"
+     },
+     {
+      "t": 8607,
+      "type": "click",
+      "detail": "button[30] «30»"
+     },
+     {
+      "t": 8678,
+      "type": "date",
+      "detail": "rep_to календарь"
+     },
+     {
+      "t": 10824,
+      "type": "click",
+      "detail": "input"
+     },
+     {
+      "t": 10905,
+      "type": "app",
+      "detail": "report_indicator_toggle count"
+     },
+     {
+      "t": 12036,
+      "type": "click",
+      "detail": "button[report_generate] «Сформировать»"
+     },
+     {
+      "t": 12207,
+      "type": "app",
+      "detail": "page_open report"
+     },
+     {
+      "t": 12216,
+      "type": "nav",
+      "detail": "#report"
+     },
+     {
+      "t": 14956,
+      "type": "click",
+      "detail": "button[report_save] «Сохранить»"
+     },
+     {
+      "t": 15022,
+      "type": "app",
+      "detail": "report_save 2026-11-01..2026-11-30"
+     },
+     {
+      "t": 15046,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   }
+  ],
+  "survey": {
+   "sus": [
+    4,
+    1,
+    5,
+    1,
+    5,
+    1,
+    5,
+    1,
+    5,
+    1
+   ],
+   "umux": [
+    6,
+    7
+   ],
+   "nps": 9,
+   "ces": 1,
+   "csat": 5,
+   "likert": [
+    5,
+    5,
+    5
+   ],
+   "comment": "ничего не раздражало"
+  }
+ },
+ {
+  "id": "s-mx46enf8-gzdj",
+  "respondent": "R3",
+  "pilot": false,
+  "started_at": "2026-12-01T04:07:33.140Z",
+  "finished_at": "2026-12-01T04:18:52.991Z",
+  "login": "petrov",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0",
+  "viewport": "1486x775",
+  "plan": [
+   "S1#1",
+   "S2#1",
+   "S3#1",
+   "S2#2",
+   "S4#1",
+   "S2#3",
+   "S5#1"
+  ],
+  "attempts": [
+   {
+    "order": 1,
+    "scenario": "S1",
+    "attempt": 1,
+    "title": "Поиск перевозки",
+    "limit_s": 180,
+    "started_at": "2026-12-01T04:08:04.353Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 7.2,
+    "clicks": 1,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 6872,
+      "type": "click",
+      "detail": "a[card_open] «Открыть карточку»"
+     },
+     {
+      "t": 7099,
+      "type": "app",
+      "detail": "card_open 108"
+     },
+     {
+      "t": 7103,
+      "type": "app",
+      "detail": "page_open trip/108"
+     },
+     {
+      "t": 7104,
+      "type": "nav",
+      "detail": "#trip/108"
+     },
+     {
+      "t": 7210,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   },
+   {
+    "order": 2,
+    "scenario": "S2",
+    "attempt": 1,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T04:08:33.018Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 81.7,
+    "clicks": 17,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 5,
+    "calendar_used": 0,
+    "dates_typed": 4,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 4833,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 4978,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 4980,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 4988,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 6804,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 15406,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 15408,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 18628,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 18631,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 24508,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 24510,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 29001,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 29002,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 38103,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 38108,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 40322,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 40324,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 40965,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 47327,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 47328,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 60937,
+      "type": "click",
+      "detail": "textarea[note]"
+     },
+     {
+      "t": 60939,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 62801,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 63117,
+      "type": "app",
+      "detail": "trip_created 109"
+     },
+     {
+      "t": 63118,
+      "type": "app",
+      "detail": "page_open trip/109"
+     },
+     {
+      "t": 63118,
+      "type": "nav",
+      "detail": "#trip/109"
+     },
+     {
+      "t": 68284,
+      "type": "click",
+      "detail": "select[status_new] «Запланировано (текущий)В пути»"
+     },
+     {
+      "t": 69956,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 70163,
+      "type": "app",
+      "detail": "page_open trip/109/resources"
+     },
+     {
+      "t": 70164,
+      "type": "nav",
+      "detail": "#trip/109/resources"
+     },
+     {
+      "t": 70208,
+      "type": "app",
+      "detail": "resources_open 109"
+     },
+     {
+      "t": 74966,
+      "type": "click",
+      "detail": "button[driver] «И. И. ИвановСвободен · кат. C,»"
+     },
+     {
+      "t": 75195,
+      "type": "app",
+      "detail": "driver_select 1"
+     },
+     {
+      "t": 79681,
+      "type": "click",
+      "detail": "button[vehicle] «КамАЗ · А123АА 02Свободен · 15»"
+     },
+     {
+      "t": 79900,
+      "type": "app",
+      "detail": "vehicle_select 1"
+     },
+     {
+      "t": 79901,
+      "type": "app",
+      "detail": "availability_check 109"
+     },
+     {
+      "t": 81261,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 81589,
+      "type": "app",
+      "detail": "assign 109"
+     },
+     {
+      "t": 81595,
+      "type": "app",
+      "detail": "page_open trip/109"
+     },
+     {
+      "t": 81598,
+      "type": "nav",
+      "detail": "#trip/109"
+     },
+     {
+      "t": 81749,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "109"
+   },
+   {
+    "order": 3,
+    "scenario": "S3",
+    "attempt": 1,
+    "title": "Статус рейса",
+    "limit_s": 180,
+    "started_at": "2026-12-01T04:10:06.050Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 20.1,
+    "clicks": 5,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 6,
+    "calendar_used": 0,
+    "dates_typed": 0,
+    "searches": 1,
+    "zero_searches": 0,
+    "search_successes": 1,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 868,
+      "type": "click",
+      "detail": "input[search_q]"
+     },
+     {
+      "t": 4440,
+      "type": "click",
+      "detail": "button[search] «Найти»"
+     },
+     {
+      "t": 4442,
+      "type": "input",
+      "detail": "search_q"
+     },
+     {
+      "t": 4675,
+      "type": "app",
+      "detail": "search_submit search"
+     },
+     {
+      "t": 4699,
+      "type": "search",
+      "detail": "«104» → 1 (цель найдена)"
+     },
+     {
+      "t": 6941,
+      "type": "click",
+      "detail": "a[card_open] «Открыть карточку»"
+     },
+     {
+      "t": 7168,
+      "type": "app",
+      "detail": "card_open 104"
+     },
+     {
+      "t": 7175,
+      "type": "app",
+      "detail": "page_open trip/104"
+     },
+     {
+      "t": 7178,
+      "type": "nav",
+      "detail": "#trip/104"
+     },
+     {
+      "t": 12233,
+      "type": "click",
+      "detail": "select[status_new] «В пути (текущий)ЗадержкаВыполн»"
+     },
+     {
+      "t": 13695,
+      "type": "app",
+      "detail": "status_select 104"
+     },
+     {
+      "t": 19556,
+      "type": "click",
+      "detail": "button[status_save] «Изменить статус»"
+     },
+     {
+      "t": 19893,
+      "type": "app",
+      "detail": "status_change 104 → done"
+     },
+     {
+      "t": 20068,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": true,
+    "created_ids": ""
+   },
+   {
+    "order": 4,
+    "scenario": "S2",
+    "attempt": 2,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T04:10:40.177Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 62.2,
+    "clicks": 12,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 966,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 1187,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 1191,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 1212,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 2356,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 6466,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 6471,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 10705,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 10707,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 14880,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 14881,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 20402,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 20403,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 31040,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 31043,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 49706,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 49709,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 49989,
+      "type": "app",
+      "detail": "trip_created 110"
+     },
+     {
+      "t": 49989,
+      "type": "app",
+      "detail": "page_open trip/110"
+     },
+     {
+      "t": 49989,
+      "type": "nav",
+      "detail": "#trip/110"
+     },
+     {
+      "t": 53470,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 53699,
+      "type": "app",
+      "detail": "page_open trip/110/resources"
+     },
+     {
+      "t": 53700,
+      "type": "nav",
+      "detail": "#trip/110/resources"
+     },
+     {
+      "t": 53768,
+      "type": "app",
+      "detail": "resources_open 110"
+     },
+     {
+      "t": 59272,
+      "type": "click",
+      "detail": "button[driver] «П. Н. ОрловСвободен · кат. C, »"
+     },
+     {
+      "t": 59507,
+      "type": "app",
+      "detail": "driver_select 2"
+     },
+     {
+      "t": 60344,
+      "type": "click",
+      "detail": "button[vehicle] «МАЗ · В456ВВ 02Свободен · 20 т»"
+     },
+     {
+      "t": 60577,
+      "type": "app",
+      "detail": "vehicle_select 2"
+     },
+     {
+      "t": 60578,
+      "type": "app",
+      "detail": "availability_check 110"
+     },
+     {
+      "t": 61842,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 62097,
+      "type": "app",
+      "detail": "assign 110"
+     },
+     {
+      "t": 62100,
+      "type": "app",
+      "detail": "page_open trip/110"
+     },
+     {
+      "t": 62100,
+      "type": "nav",
+      "detail": "#trip/110"
+     },
+     {
+      "t": 62204,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "110"
+   },
+   {
+    "order": 5,
+    "scenario": "S4",
+    "attempt": 1,
+    "title": "Статистика",
+    "limit_s": 240,
+    "started_at": "2026-12-01T04:11:52.176Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 17.3,
+    "clicks": 7,
+    "misclicks": 1,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 1,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "4",
+    "correct": 4,
+    "note": "ответ 4, верно 4",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1718,
+      "type": "misclick",
+      "detail": "div[wrap] «ГрузоперевозкиПланирование и к»"
+     },
+     {
+      "t": 2289,
+      "type": "click",
+      "detail": "a[stats] «Статистика»"
+     },
+     {
+      "t": 2512,
+      "type": "app",
+      "detail": "page_open stats"
+     },
+     {
+      "t": 2534,
+      "type": "nav",
+      "detail": "#stats"
+     },
+     {
+      "t": 4571,
+      "type": "click",
+      "detail": "input[st_to]"
+     },
+     {
+      "t": 5787,
+      "type": "click",
+      "detail": "button[calbtn]"
+     },
+     {
+      "t": 6014,
+      "type": "app",
+      "detail": "calendar_open st_to"
+     },
+     {
+      "t": 7603,
+      "type": "click",
+      "detail": "button «‹»"
+     },
+     {
+      "t": 9814,
+      "type": "click",
+      "detail": "button[30] «30»"
+     },
+     {
+      "t": 10041,
+      "type": "date",
+      "detail": "st_to календарь"
+     },
+     {
+      "t": 12290,
+      "type": "click",
+      "detail": "button[stats_show] «Показать»"
+     },
+     {
+      "t": 12640,
+      "type": "app",
+      "detail": "stats 2026-11-01..2026-11-30 total=7"
+     },
+     {
+      "t": 17367,
+      "type": "end",
+      "detail": "success · ответ 4, верно 4"
+     },
+     {
+      "t": 17372,
+      "type": "app",
+      "detail": "stats 2026-11-01..2026-11-30 total=7"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   },
+   {
+    "order": 6,
+    "scenario": "S2",
+    "attempt": 3,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T04:12:16.026Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 68.5,
+    "clicks": 13,
+    "misclicks": 1,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 964,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 1185,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 1188,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 1204,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 2644,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 5063,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 5066,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 12864,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 12867,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 17107,
+      "type": "misclick",
+      "detail": "div[row] «Пункт отправленияПункт назначе»"
+     },
+     {
+      "t": 17108,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 18536,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 21275,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 21277,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 32320,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 32322,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 49998,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 49999,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 50168,
+      "type": "app",
+      "detail": "trip_created 111"
+     },
+     {
+      "t": 50168,
+      "type": "app",
+      "detail": "page_open trip/111"
+     },
+     {
+      "t": 50169,
+      "type": "nav",
+      "detail": "#trip/111"
+     },
+     {
+      "t": 57423,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 57660,
+      "type": "app",
+      "detail": "page_open trip/111/resources"
+     },
+     {
+      "t": 57661,
+      "type": "nav",
+      "detail": "#trip/111/resources"
+     },
+     {
+      "t": 57741,
+      "type": "app",
+      "detail": "resources_open 111"
+     },
+     {
+      "t": 61010,
+      "type": "click",
+      "detail": "button[driver] «П. Н. ОрловСвободен · кат. C, »"
+     },
+     {
+      "t": 61235,
+      "type": "app",
+      "detail": "driver_select 2"
+     },
+     {
+      "t": 62533,
+      "type": "click",
+      "detail": "button[vehicle] «МАЗ · В456ВВ 02Свободен · 20 т»"
+     },
+     {
+      "t": 62761,
+      "type": "app",
+      "detail": "vehicle_select 2"
+     },
+     {
+      "t": 62761,
+      "type": "app",
+      "detail": "availability_check 111"
+     },
+     {
+      "t": 68198,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 68337,
+      "type": "app",
+      "detail": "assign 111"
+     },
+     {
+      "t": 68338,
+      "type": "app",
+      "detail": "page_open trip/111"
+     },
+     {
+      "t": 68339,
+      "type": "nav",
+      "detail": "#trip/111"
+     },
+     {
+      "t": 68470,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "111"
+   },
+   {
+    "order": 7,
+    "scenario": "S5",
+    "attempt": 1,
+    "title": "Отчёт",
+    "limit_s": 300,
+    "started_at": "2026-12-01T04:13:31.784Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 14.3,
+    "clicks": 7,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 2,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 1,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 946,
+      "type": "click",
+      "detail": "a[reports] «Отчёты»"
+     },
+     {
+      "t": 1183,
+      "type": "app",
+      "detail": "page_open reports"
+     },
+     {
+      "t": 1202,
+      "type": "nav",
+      "detail": "#reports"
+     },
+     {
+      "t": 3571,
+      "type": "click",
+      "detail": "button[calbtn]"
+     },
+     {
+      "t": 3803,
+      "type": "app",
+      "detail": "calendar_open rep_to"
+     },
+     {
+      "t": 4950,
+      "type": "click",
+      "detail": "button «‹»"
+     },
+     {
+      "t": 6391,
+      "type": "click",
+      "detail": "button[30] «30»"
+     },
+     {
+      "t": 6628,
+      "type": "date",
+      "detail": "rep_to календарь"
+     },
+     {
+      "t": 8528,
+      "type": "click",
+      "detail": "label[check] «Количество перевозок»"
+     },
+     {
+      "t": 8751,
+      "type": "app",
+      "detail": "report_indicator_toggle count"
+     },
+     {
+      "t": 9962,
+      "type": "click",
+      "detail": "button[report_generate] «Сформировать»"
+     },
+     {
+      "t": 10317,
+      "type": "app",
+      "detail": "page_open report"
+     },
+     {
+      "t": 10325,
+      "type": "nav",
+      "detail": "#report"
+     },
+     {
+      "t": 13840,
+      "type": "click",
+      "detail": "button[report_save] «Сохранить»"
+     },
+     {
+      "t": 14055,
+      "type": "app",
+      "detail": "report_save 2026-11-01..2026-11-30"
+     },
+     {
+      "t": 14302,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   }
+  ],
+  "survey": {
+   "sus": [
+    5,
+    1,
+    5,
+    4,
+    4,
+    2,
+    5,
+    1,
+    4,
+    1
+   ],
+   "umux": [
+    7,
+    6
+   ],
+   "nps": 8,
+   "ces": 3,
+   "csat": 5,
+   "likert": [
+    5,
+    4,
+    2
+   ],
+   "comment": "Короче не понятно интуитивно когда выбираешь водителей и транспорт где разделение между ними, можно добавить черту между ними"
+  }
+ },
+ {
+  "id": "s-mx46uddz-78xa",
+  "respondent": "R4",
+  "pilot": false,
+  "started_at": "2026-12-01T04:19:46.631Z",
+  "finished_at": "2026-12-01T04:26:47.909Z",
+  "login": "petrov",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0",
+  "viewport": "1486x775",
+  "plan": [
+   "S1#1",
+   "S2#1",
+   "S3#1",
+   "S2#2",
+   "S4#1",
+   "S2#3",
+   "S5#1"
+  ],
+  "attempts": [
+   {
+    "order": 1,
+    "scenario": "S1",
+    "attempt": 1,
+    "title": "Поиск перевозки",
+    "limit_s": 180,
+    "started_at": "2026-12-01T04:19:55.864Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 6,
+    "clicks": 1,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 5730,
+      "type": "click",
+      "detail": "a[card_open] «Открыть карточку»"
+     },
+     {
+      "t": 5840,
+      "type": "app",
+      "detail": "card_open 108"
+     },
+     {
+      "t": 5843,
+      "type": "app",
+      "detail": "page_open trip/108"
+     },
+     {
+      "t": 5844,
+      "type": "nav",
+      "detail": "#trip/108"
+     },
+     {
+      "t": 6029,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   },
+   {
+    "order": 2,
+    "scenario": "S2",
+    "attempt": 1,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T04:20:09.965Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 60.5,
+    "clicks": 12,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1796,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 1887,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 1889,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 1898,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 6401,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 10598,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 10600,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 16277,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 16280,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 20846,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 20850,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 25101,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 25101,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 36868,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 36870,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 45415,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 45420,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 45620,
+      "type": "app",
+      "detail": "trip_created 109"
+     },
+     {
+      "t": 45621,
+      "type": "app",
+      "detail": "page_open trip/109"
+     },
+     {
+      "t": 45623,
+      "type": "nav",
+      "detail": "#trip/109"
+     },
+     {
+      "t": 50692,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 50753,
+      "type": "app",
+      "detail": "page_open trip/109/resources"
+     },
+     {
+      "t": 50756,
+      "type": "nav",
+      "detail": "#trip/109/resources"
+     },
+     {
+      "t": 50809,
+      "type": "app",
+      "detail": "resources_open 109"
+     },
+     {
+      "t": 54715,
+      "type": "click",
+      "detail": "button[driver] «П. Н. ОрловСвободен · кат. C, »"
+     },
+     {
+      "t": 54783,
+      "type": "app",
+      "detail": "driver_select 2"
+     },
+     {
+      "t": 56030,
+      "type": "click",
+      "detail": "button[vehicle] «КамАЗ · А123АА 02Свободен · 15»"
+     },
+     {
+      "t": 56097,
+      "type": "app",
+      "detail": "vehicle_select 1"
+     },
+     {
+      "t": 56097,
+      "type": "app",
+      "detail": "availability_check 109"
+     },
+     {
+      "t": 60017,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 60187,
+      "type": "app",
+      "detail": "assign 109"
+     },
+     {
+      "t": 60190,
+      "type": "app",
+      "detail": "page_open trip/109"
+     },
+     {
+      "t": 60191,
+      "type": "nav",
+      "detail": "#trip/109"
+     },
+     {
+      "t": 60469,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "109"
+   },
+   {
+    "order": 3,
+    "scenario": "S3",
+    "attempt": 1,
+    "title": "Статус рейса",
+    "limit_s": 180,
+    "started_at": "2026-12-01T04:21:20.431Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 37.6,
+    "clicks": 9,
+    "misclicks": 0,
+    "errors": 1,
+    "backtracks": 1,
+    "navigations": 3,
+    "assists": 0,
+    "seq": 6,
+    "calendar_used": 0,
+    "dates_typed": 0,
+    "searches": 1,
+    "zero_searches": 0,
+    "search_successes": 1,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [
+     "wrong_section:resources"
+    ],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 2912,
+      "type": "click",
+      "detail": "input[search_q]"
+     },
+     {
+      "t": 3267,
+      "type": "click",
+      "detail": "input[search_q]"
+     },
+     {
+      "t": 6538,
+      "type": "click",
+      "detail": "button[search] «Найти»"
+     },
+     {
+      "t": 6542,
+      "type": "input",
+      "detail": "search_q"
+     },
+     {
+      "t": 6624,
+      "type": "app",
+      "detail": "search_submit search"
+     },
+     {
+      "t": 6636,
+      "type": "search",
+      "detail": "«104» → 1 (цель найдена)"
+     },
+     {
+      "t": 9792,
+      "type": "click",
+      "detail": "a[card_open] «Открыть карточку»"
+     },
+     {
+      "t": 9865,
+      "type": "app",
+      "detail": "card_open 104"
+     },
+     {
+      "t": 9869,
+      "type": "app",
+      "detail": "page_open trip/104"
+     },
+     {
+      "t": 9871,
+      "type": "nav",
+      "detail": "#trip/104"
+     },
+     {
+      "t": 14608,
+      "type": "click",
+      "detail": "select[status_new] «В пути (текущий)ЗадержкаВыполн»"
+     },
+     {
+      "t": 16683,
+      "type": "app",
+      "detail": "status_select 104"
+     },
+     {
+      "t": 23747,
+      "type": "click",
+      "detail": "a[res_open] «Изменить назначение»"
+     },
+     {
+      "t": 23841,
+      "type": "app",
+      "detail": "page_open trip/104/resources"
+     },
+     {
+      "t": 23841,
+      "type": "error",
+      "detail": "wrong_section:resources"
+     },
+     {
+      "t": 23842,
+      "type": "nav",
+      "detail": "#trip/104/resources"
+     },
+     {
+      "t": 23884,
+      "type": "app",
+      "detail": "resources_open 104"
+     },
+     {
+      "t": 32647,
+      "type": "click",
+      "detail": "a[res_cancel] «Отменить»"
+     },
+     {
+      "t": 32728,
+      "type": "app",
+      "detail": "resources_cancel 104"
+     },
+     {
+      "t": 32731,
+      "type": "app",
+      "detail": "page_open trip/104"
+     },
+     {
+      "t": 32732,
+      "type": "backtrack",
+      "detail": "#trip/104"
+     },
+     {
+      "t": 32733,
+      "type": "nav",
+      "detail": "#trip/104"
+     },
+     {
+      "t": 36002,
+      "type": "click",
+      "detail": "select[status_new] «В пути (текущий)ЗадержкаВыполн»"
+     },
+     {
+      "t": 36779,
+      "type": "app",
+      "detail": "status_select 104"
+     },
+     {
+      "t": 37312,
+      "type": "click",
+      "detail": "button[status_save] «Изменить статус»"
+     },
+     {
+      "t": 37463,
+      "type": "app",
+      "detail": "status_change 104 → done"
+     },
+     {
+      "t": 37610,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": true,
+    "created_ids": ""
+   },
+   {
+    "order": 4,
+    "scenario": "S2",
+    "attempt": 2,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T04:22:03.980Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 52.4,
+    "clicks": 12,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 6226,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 6313,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 6316,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 6334,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 7621,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 11933,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 11936,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 16832,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 16832,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 21023,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 21023,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 23958,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 23961,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 31346,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 31349,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 42269,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 42273,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 42407,
+      "type": "app",
+      "detail": "trip_created 110"
+     },
+     {
+      "t": 42408,
+      "type": "app",
+      "detail": "page_open trip/110"
+     },
+     {
+      "t": 42409,
+      "type": "nav",
+      "detail": "#trip/110"
+     },
+     {
+      "t": 46429,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 46664,
+      "type": "app",
+      "detail": "page_open trip/110/resources"
+     },
+     {
+      "t": 46666,
+      "type": "nav",
+      "detail": "#trip/110/resources"
+     },
+     {
+      "t": 46728,
+      "type": "app",
+      "detail": "resources_open 110"
+     },
+     {
+      "t": 47781,
+      "type": "click",
+      "detail": "button[driver] «П. Н. ОрловСвободен · кат. C, »"
+     },
+     {
+      "t": 47847,
+      "type": "app",
+      "detail": "driver_select 2"
+     },
+     {
+      "t": 49620,
+      "type": "click",
+      "detail": "button[vehicle] «МАЗ · В456ВВ 02Свободен · 20 т»"
+     },
+     {
+      "t": 49734,
+      "type": "app",
+      "detail": "vehicle_select 2"
+     },
+     {
+      "t": 49734,
+      "type": "app",
+      "detail": "availability_check 110"
+     },
+     {
+      "t": 52224,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 52369,
+      "type": "app",
+      "detail": "assign 110"
+     },
+     {
+      "t": 52372,
+      "type": "app",
+      "detail": "page_open trip/110"
+     },
+     {
+      "t": 52374,
+      "type": "nav",
+      "detail": "#trip/110"
+     },
+     {
+      "t": 52421,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "110"
+   },
+   {
+    "order": 5,
+    "scenario": "S4",
+    "attempt": 1,
+    "title": "Статистика",
+    "limit_s": 240,
+    "started_at": "2026-12-01T04:23:04.909Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 20.5,
+    "clicks": 5,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 1,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "4",
+    "correct": 4,
+    "note": "ответ 4, верно 4",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1751,
+      "type": "click",
+      "detail": "a[stats] «Статистика»"
+     },
+     {
+      "t": 1879,
+      "type": "app",
+      "detail": "page_open stats"
+     },
+     {
+      "t": 1885,
+      "type": "nav",
+      "detail": "#stats"
+     },
+     {
+      "t": 6305,
+      "type": "click",
+      "detail": "button[calbtn]"
+     },
+     {
+      "t": 6425,
+      "type": "app",
+      "detail": "calendar_open st_to"
+     },
+     {
+      "t": 9232,
+      "type": "click",
+      "detail": "button «‹»"
+     },
+     {
+      "t": 11424,
+      "type": "click",
+      "detail": "button[30] «30»"
+     },
+     {
+      "t": 11546,
+      "type": "date",
+      "detail": "st_to календарь"
+     },
+     {
+      "t": 13845,
+      "type": "click",
+      "detail": "button[stats_show] «Показать»"
+     },
+     {
+      "t": 14064,
+      "type": "app",
+      "detail": "stats 2026-11-01..2026-11-30 total=7"
+     },
+     {
+      "t": 20570,
+      "type": "end",
+      "detail": "success · ответ 4, верно 4"
+     },
+     {
+      "t": 20578,
+      "type": "app",
+      "detail": "stats 2026-11-01..2026-11-30 total=7"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   },
+   {
+    "order": 6,
+    "scenario": "S2",
+    "attempt": 3,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T04:23:30.963Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 55.2,
+    "clicks": 13,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 2827,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 2927,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 2931,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 2950,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 4983,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 7589,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 7591,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 12417,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 12418,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 13082,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 16681,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 16684,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 18789,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 18790,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 32469,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 32473,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 43949,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 43952,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 44148,
+      "type": "app",
+      "detail": "trip_created 111"
+     },
+     {
+      "t": 44149,
+      "type": "app",
+      "detail": "page_open trip/111"
+     },
+     {
+      "t": 44151,
+      "type": "nav",
+      "detail": "#trip/111"
+     },
+     {
+      "t": 48066,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 48296,
+      "type": "app",
+      "detail": "page_open trip/111/resources"
+     },
+     {
+      "t": 48298,
+      "type": "nav",
+      "detail": "#trip/111/resources"
+     },
+     {
+      "t": 48361,
+      "type": "app",
+      "detail": "resources_open 111"
+     },
+     {
+      "t": 51621,
+      "type": "click",
+      "detail": "button[driver] «Д. В. КузнецовСвободен · кат. »"
+     },
+     {
+      "t": 51747,
+      "type": "app",
+      "detail": "driver_select 4"
+     },
+     {
+      "t": 52666,
+      "type": "click",
+      "detail": "button[vehicle] «Volvo · Е321ЕЕ 02Свободен · 25»"
+     },
+     {
+      "t": 52787,
+      "type": "app",
+      "detail": "vehicle_select 4"
+     },
+     {
+      "t": 52788,
+      "type": "app",
+      "detail": "availability_check 111"
+     },
+     {
+      "t": 54793,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 54945,
+      "type": "app",
+      "detail": "assign 111"
+     },
+     {
+      "t": 54948,
+      "type": "app",
+      "detail": "page_open trip/111"
+     },
+     {
+      "t": 54950,
+      "type": "nav",
+      "detail": "#trip/111"
+     },
+     {
+      "t": 55187,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "111"
+   },
+   {
+    "order": 7,
+    "scenario": "S5",
+    "attempt": 1,
+    "title": "Отчёт",
+    "limit_s": 300,
+    "started_at": "2026-12-01T04:24:32.941Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 18.6,
+    "clicks": 7,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 2,
+    "assists": 0,
+    "seq": 6,
+    "calendar_used": 1,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1386,
+      "type": "click",
+      "detail": "a[reports] «Отчёты»"
+     },
+     {
+      "t": 1487,
+      "type": "app",
+      "detail": "page_open reports"
+     },
+     {
+      "t": 1502,
+      "type": "nav",
+      "detail": "#reports"
+     },
+     {
+      "t": 5935,
+      "type": "click",
+      "detail": "button[calbtn]"
+     },
+     {
+      "t": 6041,
+      "type": "app",
+      "detail": "calendar_open rep_to"
+     },
+     {
+      "t": 8792,
+      "type": "click",
+      "detail": "button «‹»"
+     },
+     {
+      "t": 10510,
+      "type": "click",
+      "detail": "button[30] «30»"
+     },
+     {
+      "t": 10629,
+      "type": "date",
+      "detail": "rep_to календарь"
+     },
+     {
+      "t": 12820,
+      "type": "click",
+      "detail": "label[check] «Количество перевозок»"
+     },
+     {
+      "t": 12933,
+      "type": "app",
+      "detail": "report_indicator_toggle count"
+     },
+     {
+      "t": 15473,
+      "type": "click",
+      "detail": "button[report_generate] «Сформировать»"
+     },
+     {
+      "t": 15675,
+      "type": "app",
+      "detail": "page_open report"
+     },
+     {
+      "t": 15683,
+      "type": "nav",
+      "detail": "#report"
+     },
+     {
+      "t": 18244,
+      "type": "click",
+      "detail": "button[report_save] «Сохранить»"
+     },
+     {
+      "t": 18348,
+      "type": "app",
+      "detail": "report_save 2026-11-01..2026-11-30"
+     },
+     {
+      "t": 18565,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   }
+  ],
+  "survey": {
+   "sus": [
+    5,
+    2,
+    4,
+    4,
+    5,
+    2,
+    4,
+    5,
+    4,
+    2
+   ],
+   "umux": [
+    7,
+    6
+   ],
+   "nps": 9,
+   "ces": 3,
+   "csat": 5,
+   "likert": [
+    4,
+    5,
+    5
+   ],
+   "comment": ""
+  }
+ },
+ {
+  "id": "s-mx476y04-bshe",
+  "respondent": "R5",
+  "pilot": false,
+  "started_at": "2026-12-01T04:29:33.220Z",
+  "finished_at": "2026-12-01T04:35:10.220Z",
+  "login": "petrov",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0",
+  "viewport": "1486x775",
+  "plan": [
+   "S1#1",
+   "S2#1",
+   "S3#1",
+   "S2#2",
+   "S4#1",
+   "S2#3",
+   "S5#1"
+  ],
+  "attempts": [
+   {
+    "order": 1,
+    "scenario": "S1",
+    "attempt": 1,
+    "title": "Поиск перевозки",
+    "limit_s": 180,
+    "started_at": "2026-12-01T04:29:50.727Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 2.5,
+    "clicks": 1,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 2144,
+      "type": "click",
+      "detail": "a[card_open] «Открыть карточку»"
+     },
+     {
+      "t": 2365,
+      "type": "app",
+      "detail": "card_open 108"
+     },
+     {
+      "t": 2365,
+      "type": "app",
+      "detail": "page_open trip/108"
+     },
+     {
+      "t": 2367,
+      "type": "nav",
+      "detail": "#trip/108"
+     },
+     {
+      "t": 2519,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   },
+   {
+    "order": 2,
+    "scenario": "S2",
+    "attempt": 1,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T04:30:19.383Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 49.9,
+    "clicks": 15,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 6,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1032,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 1258,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 1259,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 1261,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 2273,
+      "type": "click",
+      "detail": "label[field] «Пункт отправления»"
+     },
+     {
+      "t": 6581,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 6583,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 9489,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 9491,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 12163,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 12166,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 14149,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 14152,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 18379,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 18381,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 24616,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 24620,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 24914,
+      "type": "app",
+      "detail": "trip_created 109"
+     },
+     {
+      "t": 24914,
+      "type": "app",
+      "detail": "page_open trip/109"
+     },
+     {
+      "t": 24915,
+      "type": "nav",
+      "detail": "#trip/109"
+     },
+     {
+      "t": 29376,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 29605,
+      "type": "app",
+      "detail": "page_open trip/109/resources"
+     },
+     {
+      "t": 29609,
+      "type": "nav",
+      "detail": "#trip/109/resources"
+     },
+     {
+      "t": 29645,
+      "type": "app",
+      "detail": "resources_open 109"
+     },
+     {
+      "t": 32160,
+      "type": "click",
+      "detail": "button[driver] «И. И. ИвановСвободен · кат. C,»"
+     },
+     {
+      "t": 32389,
+      "type": "app",
+      "detail": "driver_select 1"
+     },
+     {
+      "t": 34579,
+      "type": "click",
+      "detail": "button[vehicle] «МАЗ · В456ВВ 02Свободен · 20 т»"
+     },
+     {
+      "t": 34800,
+      "type": "app",
+      "detail": "vehicle_select 2"
+     },
+     {
+      "t": 34800,
+      "type": "app",
+      "detail": "availability_check 109"
+     },
+     {
+      "t": 35730,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 36027,
+      "type": "app",
+      "detail": "assign 109"
+     },
+     {
+      "t": 36028,
+      "type": "app",
+      "detail": "page_open trip/109"
+     },
+     {
+      "t": 36028,
+      "type": "nav",
+      "detail": "#trip/109"
+     },
+     {
+      "t": 44126,
+      "type": "click",
+      "detail": "button[edit_start] «Редактировать»"
+     },
+     {
+      "t": 44297,
+      "type": "app",
+      "detail": "card_edit_start 109"
+     },
+     {
+      "t": 45536,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 49547,
+      "type": "click",
+      "detail": "button[trip_save] «Сохранить»"
+     },
+     {
+      "t": 49551,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 49890,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": true,
+    "created_ids": "109"
+   },
+   {
+    "order": 3,
+    "scenario": "S3",
+    "attempt": 1,
+    "title": "Статус рейса",
+    "limit_s": 180,
+    "started_at": "2026-12-01T04:31:15.200Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 12.5,
+    "clicks": 6,
+    "misclicks": 0,
+    "errors": 1,
+    "backtracks": 1,
+    "navigations": 3,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 0,
+    "searches": 1,
+    "zero_searches": 0,
+    "search_successes": 1,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [
+     "wrong_section:resources"
+    ],
+    "events": [
+     {
+      "t": 1,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1571,
+      "type": "click",
+      "detail": "input[search_q]"
+     },
+     {
+      "t": 2578,
+      "type": "input",
+      "detail": "search_q"
+     },
+     {
+      "t": 2578,
+      "type": "app",
+      "detail": "search_submit search"
+     },
+     {
+      "t": 2580,
+      "type": "search",
+      "detail": "«104» → 1 (цель найдена)"
+     },
+     {
+      "t": 4014,
+      "type": "click",
+      "detail": "a[card_open] «Открыть карточку»"
+     },
+     {
+      "t": 4251,
+      "type": "app",
+      "detail": "card_open 104"
+     },
+     {
+      "t": 4255,
+      "type": "app",
+      "detail": "page_open trip/104"
+     },
+     {
+      "t": 4257,
+      "type": "nav",
+      "detail": "#trip/104"
+     },
+     {
+      "t": 6336,
+      "type": "click",
+      "detail": "a[res_open] «Изменить назначение»"
+     },
+     {
+      "t": 6569,
+      "type": "app",
+      "detail": "page_open trip/104/resources"
+     },
+     {
+      "t": 6569,
+      "type": "error",
+      "detail": "wrong_section:resources"
+     },
+     {
+      "t": 6570,
+      "type": "nav",
+      "detail": "#trip/104/resources"
+     },
+     {
+      "t": 6631,
+      "type": "app",
+      "detail": "resources_open 104"
+     },
+     {
+      "t": 8031,
+      "type": "click",
+      "detail": "a[res_cancel] «Отменить»"
+     },
+     {
+      "t": 8254,
+      "type": "app",
+      "detail": "resources_cancel 104"
+     },
+     {
+      "t": 8257,
+      "type": "app",
+      "detail": "page_open trip/104"
+     },
+     {
+      "t": 8259,
+      "type": "backtrack",
+      "detail": "#trip/104"
+     },
+     {
+      "t": 8259,
+      "type": "nav",
+      "detail": "#trip/104"
+     },
+     {
+      "t": 10231,
+      "type": "click",
+      "detail": "select[status_new] «В пути (текущий)ЗадержкаВыполн»"
+     },
+     {
+      "t": 11573,
+      "type": "app",
+      "detail": "status_select 104"
+     },
+     {
+      "t": 12162,
+      "type": "click",
+      "detail": "button[status_save] «Изменить статус»"
+     },
+     {
+      "t": 12422,
+      "type": "app",
+      "detail": "status_change 104 → done"
+     },
+     {
+      "t": 12545,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": true,
+    "created_ids": ""
+   },
+   {
+    "order": 4,
+    "scenario": "S2",
+    "attempt": 2,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T04:31:33.347Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 41.9,
+    "clicks": 16,
+    "misclicks": 3,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 966,
+      "type": "click",
+      "detail": "input[search_q]"
+     },
+     {
+      "t": 2343,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 2568,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 2574,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 2586,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 3321,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 5881,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 5886,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 8804,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 8808,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 14125,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 22565,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 22568,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 25493,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 25496,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 30022,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 30023,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 35086,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 35090,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 35355,
+      "type": "app",
+      "detail": "trip_created 110"
+     },
+     {
+      "t": 35356,
+      "type": "app",
+      "detail": "page_open trip/110"
+     },
+     {
+      "t": 35356,
+      "type": "nav",
+      "detail": "#trip/110"
+     },
+     {
+      "t": 37338,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 37560,
+      "type": "app",
+      "detail": "page_open trip/110/resources"
+     },
+     {
+      "t": 37562,
+      "type": "nav",
+      "detail": "#trip/110/resources"
+     },
+     {
+      "t": 37600,
+      "type": "app",
+      "detail": "resources_open 110"
+     },
+     {
+      "t": 38237,
+      "type": "click",
+      "detail": "button[driver] «Д. В. КузнецовСвободен · кат. »"
+     },
+     {
+      "t": 38463,
+      "type": "app",
+      "detail": "driver_select 4"
+     },
+     {
+      "t": 39024,
+      "type": "misclick",
+      "detail": "div[row] «ТранспортVolvo · Е321ЕЕ 02Своб»"
+     },
+     {
+      "t": 39236,
+      "type": "misclick",
+      "detail": "div[row] «ТранспортVolvo · Е321ЕЕ 02Своб»"
+     },
+     {
+      "t": 39659,
+      "type": "misclick",
+      "detail": "div[row] «ТранспортVolvo · Е321ЕЕ 02Своб»"
+     },
+     {
+      "t": 40153,
+      "type": "click",
+      "detail": "button[vehicle] «Volvo · Е321ЕЕ 02Свободен · 25»"
+     },
+     {
+      "t": 40383,
+      "type": "app",
+      "detail": "vehicle_select 4"
+     },
+     {
+      "t": 40384,
+      "type": "app",
+      "detail": "availability_check 110"
+     },
+     {
+      "t": 41409,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 41723,
+      "type": "app",
+      "detail": "assign 110"
+     },
+     {
+      "t": 41726,
+      "type": "app",
+      "detail": "page_open trip/110"
+     },
+     {
+      "t": 41728,
+      "type": "nav",
+      "detail": "#trip/110"
+     },
+     {
+      "t": 41876,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "110"
+   },
+   {
+    "order": 5,
+    "scenario": "S4",
+    "attempt": 1,
+    "title": "Статистика",
+    "limit_s": 240,
+    "started_at": "2026-12-01T04:32:22.723Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 15.8,
+    "clicks": 6,
+    "misclicks": 1,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 1,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "4",
+    "correct": 4,
+    "note": "ответ 4, верно 4",
+    "error_list": [],
+    "events": [
+     {
+      "t": 1,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1673,
+      "type": "click",
+      "detail": "a[stats] «Статистика»"
+     },
+     {
+      "t": 1914,
+      "type": "app",
+      "detail": "page_open stats"
+     },
+     {
+      "t": 1932,
+      "type": "nav",
+      "detail": "#stats"
+     },
+     {
+      "t": 5656,
+      "type": "click",
+      "detail": "button[calbtn]"
+     },
+     {
+      "t": 5886,
+      "type": "app",
+      "detail": "calendar_open st_to"
+     },
+     {
+      "t": 7271,
+      "type": "misclick",
+      "detail": "div[cal-head] «‹Декабрь 2026›»"
+     },
+     {
+      "t": 7753,
+      "type": "click",
+      "detail": "button «‹»"
+     },
+     {
+      "t": 9316,
+      "type": "click",
+      "detail": "button[30] «30»"
+     },
+     {
+      "t": 9537,
+      "type": "date",
+      "detail": "st_to календарь"
+     },
+     {
+      "t": 10552,
+      "type": "click",
+      "detail": "button[stats_show] «Показать»"
+     },
+     {
+      "t": 10852,
+      "type": "app",
+      "detail": "stats 2026-11-01..2026-11-30 total=7"
+     },
+     {
+      "t": 15895,
+      "type": "end",
+      "detail": "success · ответ 4, верно 4"
+     },
+     {
+      "t": 15907,
+      "type": "app",
+      "detail": "stats 2026-11-01..2026-11-30 total=7"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   },
+   {
+    "order": 6,
+    "scenario": "S2",
+    "attempt": 3,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T04:32:43.073Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 31.8,
+    "clicks": 12,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1550,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 1773,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 1779,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 1796,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 2589,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 6014,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 6018,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 9592,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 9595,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 13611,
+      "type": "click",
+      "detail": "label[field] «Масса, т»"
+     },
+     {
+      "t": 13613,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 15975,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 15975,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 20538,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 20541,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 25374,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 25378,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 25656,
+      "type": "app",
+      "detail": "trip_created 111"
+     },
+     {
+      "t": 25657,
+      "type": "app",
+      "detail": "page_open trip/111"
+     },
+     {
+      "t": 25659,
+      "type": "nav",
+      "detail": "#trip/111"
+     },
+     {
+      "t": 28204,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 28429,
+      "type": "app",
+      "detail": "page_open trip/111/resources"
+     },
+     {
+      "t": 28430,
+      "type": "nav",
+      "detail": "#trip/111/resources"
+     },
+     {
+      "t": 28488,
+      "type": "app",
+      "detail": "resources_open 111"
+     },
+     {
+      "t": 29109,
+      "type": "click",
+      "detail": "button[driver] «Д. В. КузнецовСвободен · кат. »"
+     },
+     {
+      "t": 29342,
+      "type": "app",
+      "detail": "driver_select 4"
+     },
+     {
+      "t": 29880,
+      "type": "click",
+      "detail": "button[vehicle] «Volvo · Е321ЕЕ 02Свободен · 25»"
+     },
+     {
+      "t": 30101,
+      "type": "app",
+      "detail": "vehicle_select 4"
+     },
+     {
+      "t": 30101,
+      "type": "app",
+      "detail": "availability_check 111"
+     },
+     {
+      "t": 31239,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 31530,
+      "type": "app",
+      "detail": "assign 111"
+     },
+     {
+      "t": 31538,
+      "type": "app",
+      "detail": "page_open trip/111"
+     },
+     {
+      "t": 31540,
+      "type": "nav",
+      "detail": "#trip/111"
+     },
+     {
+      "t": 31840,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "111"
+   },
+   {
+    "order": 7,
+    "scenario": "S5",
+    "attempt": 1,
+    "title": "Отчёт",
+    "limit_s": 300,
+    "started_at": "2026-12-01T04:33:32.537Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 12,
+    "clicks": 8,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 2,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 1,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 2176,
+      "type": "click",
+      "detail": "a[reports] «Отчёты»"
+     },
+     {
+      "t": 2405,
+      "type": "app",
+      "detail": "page_open reports"
+     },
+     {
+      "t": 2429,
+      "type": "nav",
+      "detail": "#reports"
+     },
+     {
+      "t": 3258,
+      "type": "click",
+      "detail": "input[rep_to]"
+     },
+     {
+      "t": 4409,
+      "type": "click",
+      "detail": "button[calbtn]"
+     },
+     {
+      "t": 4638,
+      "type": "app",
+      "detail": "calendar_open rep_to"
+     },
+     {
+      "t": 5408,
+      "type": "click",
+      "detail": "button «‹»"
+     },
+     {
+      "t": 6642,
+      "type": "click",
+      "detail": "button[30] «30»"
+     },
+     {
+      "t": 6867,
+      "type": "date",
+      "detail": "rep_to календарь"
+     },
+     {
+      "t": 8782,
+      "type": "click",
+      "detail": "label[check] «Количество перевозок»"
+     },
+     {
+      "t": 9019,
+      "type": "app",
+      "detail": "report_indicator_toggle count"
+     },
+     {
+      "t": 9661,
+      "type": "click",
+      "detail": "button[report_generate] «Сформировать»"
+     },
+     {
+      "t": 9983,
+      "type": "app",
+      "detail": "page_open report"
+     },
+     {
+      "t": 9990,
+      "type": "nav",
+      "detail": "#report"
+     },
+     {
+      "t": 11653,
+      "type": "click",
+      "detail": "button[report_save] «Сохранить»"
+     },
+     {
+      "t": 11888,
+      "type": "app",
+      "detail": "report_save 2026-11-01..2026-11-30"
+     },
+     {
+      "t": 12047,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   }
+  ],
+  "survey": {
+   "sus": [
+    5,
+    1,
+    5,
+    2,
+    4,
+    2,
+    4,
+    2,
+    4,
+    2
+   ],
+   "umux": [
+    6,
+    7
+   ],
+   "nps": 10,
+   "ces": 1,
+   "csat": 4,
+   "likert": [
+    4,
+    5,
+    5
+   ],
+   "comment": ""
+  }
+ },
+ {
+  "id": "s-mx47fcf9-8he3",
+  "respondent": "R6",
+  "pilot": false,
+  "started_at": "2026-12-01T04:36:05.158Z",
+  "finished_at": "2026-12-01T04:42:28.301Z",
+  "login": "petrov",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0",
+  "viewport": "1486x775",
+  "plan": [
+   "S1#1",
+   "S2#1",
+   "S3#1",
+   "S2#2",
+   "S4#1",
+   "S2#3",
+   "S5#1"
+  ],
+  "attempts": [
+   {
+    "order": 1,
+    "scenario": "S1",
+    "attempt": 1,
+    "title": "Поиск перевозки",
+    "limit_s": 180,
+    "started_at": "2026-12-01T04:36:18.415Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 4.5,
+    "clicks": 1,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 6,
+    "calendar_used": 0,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 4098,
+      "type": "click",
+      "detail": "a[card_open] «Открыть карточку»"
+     },
+     {
+      "t": 4331,
+      "type": "app",
+      "detail": "card_open 108"
+     },
+     {
+      "t": 4332,
+      "type": "app",
+      "detail": "page_open trip/108"
+     },
+     {
+      "t": 4332,
+      "type": "nav",
+      "detail": "#trip/108"
+     },
+     {
+      "t": 4517,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   },
+   {
+    "order": 2,
+    "scenario": "S2",
+    "attempt": 1,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T04:36:41.544Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 46.1,
+    "clicks": 12,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1246,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 1467,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 1470,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 1480,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 3041,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 9369,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 9371,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 15569,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 15571,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 20524,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 20526,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 23531,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 23533,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 27667,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 27668,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 34888,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 34891,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 35684,
+      "type": "app",
+      "detail": "trip_created 109"
+     },
+     {
+      "t": 35684,
+      "type": "app",
+      "detail": "page_open trip/109"
+     },
+     {
+      "t": 35685,
+      "type": "nav",
+      "detail": "#trip/109"
+     },
+     {
+      "t": 39481,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 39701,
+      "type": "app",
+      "detail": "page_open trip/109/resources"
+     },
+     {
+      "t": 39703,
+      "type": "nav",
+      "detail": "#trip/109/resources"
+     },
+     {
+      "t": 39780,
+      "type": "app",
+      "detail": "resources_open 109"
+     },
+     {
+      "t": 41476,
+      "type": "click",
+      "detail": "button[driver] «Д. В. КузнецовСвободен · кат. »"
+     },
+     {
+      "t": 41699,
+      "type": "app",
+      "detail": "driver_select 4"
+     },
+     {
+      "t": 42918,
+      "type": "click",
+      "detail": "button[vehicle] «Volvo · Е321ЕЕ 02Свободен · 25»"
+     },
+     {
+      "t": 43148,
+      "type": "app",
+      "detail": "vehicle_select 4"
+     },
+     {
+      "t": 43148,
+      "type": "app",
+      "detail": "availability_check 109"
+     },
+     {
+      "t": 45600,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 45922,
+      "type": "app",
+      "detail": "assign 109"
+     },
+     {
+      "t": 45925,
+      "type": "app",
+      "detail": "page_open trip/109"
+     },
+     {
+      "t": 45926,
+      "type": "nav",
+      "detail": "#trip/109"
+     },
+     {
+      "t": 46144,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "109"
+   },
+   {
+    "order": 3,
+    "scenario": "S3",
+    "attempt": 1,
+    "title": "Статус рейса",
+    "limit_s": 180,
+    "started_at": "2026-12-01T04:37:35.613Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 18.1,
+    "clicks": 4,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 6,
+    "calendar_used": 0,
+    "dates_typed": 0,
+    "searches": 1,
+    "zero_searches": 0,
+    "search_successes": 1,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1974,
+      "type": "click",
+      "detail": "input[search_q]"
+     },
+     {
+      "t": 5577,
+      "type": "input",
+      "detail": "search_q"
+     },
+     {
+      "t": 5578,
+      "type": "app",
+      "detail": "search_submit search"
+     },
+     {
+      "t": 5582,
+      "type": "search",
+      "detail": "«104» → 1 (цель найдена)"
+     },
+     {
+      "t": 9988,
+      "type": "click",
+      "detail": "a[card_open] «Открыть карточку»"
+     },
+     {
+      "t": 10210,
+      "type": "app",
+      "detail": "card_open 104"
+     },
+     {
+      "t": 10213,
+      "type": "app",
+      "detail": "page_open trip/104"
+     },
+     {
+      "t": 10217,
+      "type": "nav",
+      "detail": "#trip/104"
+     },
+     {
+      "t": 14552,
+      "type": "click",
+      "detail": "select[status_new] «В пути (текущий)ЗадержкаВыполн»"
+     },
+     {
+      "t": 16646,
+      "type": "app",
+      "detail": "status_select 104"
+     },
+     {
+      "t": 17543,
+      "type": "click",
+      "detail": "button[status_save] «Изменить статус»"
+     },
+     {
+      "t": 17847,
+      "type": "app",
+      "detail": "status_change 104 → done"
+     },
+     {
+      "t": 18064,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": true,
+    "created_ids": ""
+   },
+   {
+    "order": 4,
+    "scenario": "S2",
+    "attempt": 2,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T04:38:05.665Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 42.6,
+    "clicks": 12,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 855,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 1091,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 1095,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 1107,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 2298,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 8140,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 8144,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 14570,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 14572,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 18202,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 18203,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 22003,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 22004,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 26603,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 26605,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 33476,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 33479,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 33731,
+      "type": "app",
+      "detail": "trip_created 110"
+     },
+     {
+      "t": 33732,
+      "type": "app",
+      "detail": "page_open trip/110"
+     },
+     {
+      "t": 33732,
+      "type": "nav",
+      "detail": "#trip/110"
+     },
+     {
+      "t": 37510,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 37738,
+      "type": "app",
+      "detail": "page_open trip/110/resources"
+     },
+     {
+      "t": 37741,
+      "type": "nav",
+      "detail": "#trip/110/resources"
+     },
+     {
+      "t": 37779,
+      "type": "app",
+      "detail": "resources_open 110"
+     },
+     {
+      "t": 39047,
+      "type": "click",
+      "detail": "button[driver] «Д. В. КузнецовСвободен · кат. »"
+     },
+     {
+      "t": 39275,
+      "type": "app",
+      "detail": "driver_select 4"
+     },
+     {
+      "t": 40126,
+      "type": "click",
+      "detail": "button[vehicle] «Volvo · Е321ЕЕ 02Свободен · 25»"
+     },
+     {
+      "t": 40347,
+      "type": "app",
+      "detail": "vehicle_select 4"
+     },
+     {
+      "t": 40347,
+      "type": "app",
+      "detail": "availability_check 110"
+     },
+     {
+      "t": 42099,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 42370,
+      "type": "app",
+      "detail": "assign 110"
+     },
+     {
+      "t": 42371,
+      "type": "app",
+      "detail": "page_open trip/110"
+     },
+     {
+      "t": 42371,
+      "type": "nav",
+      "detail": "#trip/110"
+     },
+     {
+      "t": 42636,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "110"
+   },
+   {
+    "order": 5,
+    "scenario": "S4",
+    "attempt": 1,
+    "title": "Статистика",
+    "limit_s": 240,
+    "started_at": "2026-12-01T04:38:58.469Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 15.9,
+    "clicks": 5,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 1,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "4",
+    "correct": 4,
+    "note": "ответ 4, верно 4",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1213,
+      "type": "click",
+      "detail": "a[stats] «Статистика»"
+     },
+     {
+      "t": 1439,
+      "type": "app",
+      "detail": "page_open stats"
+     },
+     {
+      "t": 1452,
+      "type": "nav",
+      "detail": "#stats"
+     },
+     {
+      "t": 4050,
+      "type": "click",
+      "detail": "button[calbtn]"
+     },
+     {
+      "t": 4276,
+      "type": "app",
+      "detail": "calendar_open st_to"
+     },
+     {
+      "t": 6121,
+      "type": "click",
+      "detail": "button «‹»"
+     },
+     {
+      "t": 8041,
+      "type": "click",
+      "detail": "button[30] «30»"
+     },
+     {
+      "t": 8263,
+      "type": "date",
+      "detail": "st_to календарь"
+     },
+     {
+      "t": 9670,
+      "type": "click",
+      "detail": "button[stats_show] «Показать»"
+     },
+     {
+      "t": 9928,
+      "type": "app",
+      "detail": "stats 2026-11-01..2026-11-30 total=7"
+     },
+     {
+      "t": 15933,
+      "type": "end",
+      "detail": "success · ответ 4, верно 4"
+     },
+     {
+      "t": 15942,
+      "type": "app",
+      "detail": "stats 2026-11-01..2026-11-30 total=7"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   },
+   {
+    "order": 6,
+    "scenario": "S2",
+    "attempt": 3,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T04:39:23.901Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 45.1,
+    "clicks": 12,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 822,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 1052,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 1055,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 1070,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 2462,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 7599,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 7603,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 15015,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 15017,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 19991,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 19992,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 22535,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 22538,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 28687,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 30246,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 37126,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 37129,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 37430,
+      "type": "app",
+      "detail": "trip_created 111"
+     },
+     {
+      "t": 37431,
+      "type": "app",
+      "detail": "page_open trip/111"
+     },
+     {
+      "t": 37433,
+      "type": "nav",
+      "detail": "#trip/111"
+     },
+     {
+      "t": 40505,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 40736,
+      "type": "app",
+      "detail": "page_open trip/111/resources"
+     },
+     {
+      "t": 40738,
+      "type": "nav",
+      "detail": "#trip/111/resources"
+     },
+     {
+      "t": 40777,
+      "type": "app",
+      "detail": "resources_open 111"
+     },
+     {
+      "t": 41971,
+      "type": "click",
+      "detail": "button[driver] «Д. В. КузнецовСвободен · кат. »"
+     },
+     {
+      "t": 42205,
+      "type": "app",
+      "detail": "driver_select 4"
+     },
+     {
+      "t": 42797,
+      "type": "click",
+      "detail": "button[vehicle] «Volvo · Е321ЕЕ 02Свободен · 25»"
+     },
+     {
+      "t": 43034,
+      "type": "app",
+      "detail": "vehicle_select 4"
+     },
+     {
+      "t": 43035,
+      "type": "app",
+      "detail": "availability_check 111"
+     },
+     {
+      "t": 44541,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 44821,
+      "type": "app",
+      "detail": "assign 111"
+     },
+     {
+      "t": 44822,
+      "type": "app",
+      "detail": "page_open trip/111"
+     },
+     {
+      "t": 44822,
+      "type": "nav",
+      "detail": "#trip/111"
+     },
+     {
+      "t": 45113,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "111"
+   },
+   {
+    "order": 7,
+    "scenario": "S5",
+    "attempt": 1,
+    "title": "Отчёт",
+    "limit_s": 300,
+    "started_at": "2026-12-01T04:40:20.087Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 14.6,
+    "clicks": 7,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 2,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 1,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1002,
+      "type": "click",
+      "detail": "a[reports] «Отчёты»"
+     },
+     {
+      "t": 1237,
+      "type": "app",
+      "detail": "page_open reports"
+     },
+     {
+      "t": 1262,
+      "type": "nav",
+      "detail": "#reports"
+     },
+     {
+      "t": 4002,
+      "type": "click",
+      "detail": "button[calbtn]"
+     },
+     {
+      "t": 4229,
+      "type": "app",
+      "detail": "calendar_open rep_to"
+     },
+     {
+      "t": 5383,
+      "type": "click",
+      "detail": "button «‹»"
+     },
+     {
+      "t": 7157,
+      "type": "click",
+      "detail": "button[30] «30»"
+     },
+     {
+      "t": 7376,
+      "type": "date",
+      "detail": "rep_to календарь"
+     },
+     {
+      "t": 9788,
+      "type": "click",
+      "detail": "label[check] «Количество перевозок»"
+     },
+     {
+      "t": 10011,
+      "type": "app",
+      "detail": "report_indicator_toggle count"
+     },
+     {
+      "t": 11159,
+      "type": "click",
+      "detail": "button[report_generate] «Сформировать»"
+     },
+     {
+      "t": 11455,
+      "type": "app",
+      "detail": "page_open report"
+     },
+     {
+      "t": 11459,
+      "type": "nav",
+      "detail": "#report"
+     },
+     {
+      "t": 14177,
+      "type": "click",
+      "detail": "button[report_save] «Сохранить»"
+     },
+     {
+      "t": 14397,
+      "type": "app",
+      "detail": "report_save 2026-11-01..2026-11-30"
+     },
+     {
+      "t": 14555,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   }
+  ],
+  "survey": {
+   "sus": [
+    5,
+    1,
+    5,
+    1,
+    5,
+    1,
+    4,
+    1,
+    5,
+    1
+   ],
+   "umux": [
+    6,
+    7
+   ],
+   "nps": 10,
+   "ces": 1,
+   "csat": 5,
+   "likert": [
+    5,
+    5,
+    5
+   ],
+   "comment": ""
+  }
+ },
+ {
+  "id": "s-mx47p5kb-x20v",
+  "respondent": "R7",
+  "pilot": false,
+  "started_at": "2026-12-01T04:43:42.827Z",
+  "finished_at": "2026-12-01T04:46:31.712Z",
+  "login": "petrov",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0",
+  "viewport": "1486x775",
+  "plan": [
+   "S1#1",
+   "S2#1",
+   "S3#1",
+   "S2#2",
+   "S4#1",
+   "S2#3",
+   "S5#1"
+  ],
+  "attempts": [
+   {
+    "order": 1,
+    "scenario": "S1",
+    "attempt": 1,
+    "title": "Поиск перевозки",
+    "limit_s": 180,
+    "started_at": "2026-12-01T04:43:45.164Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 1.3,
+    "clicks": 1,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 1,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1015,
+      "type": "click",
+      "detail": "a[card_open] «Открыть карточку»"
+     },
+     {
+      "t": 1138,
+      "type": "app",
+      "detail": "card_open 108"
+     },
+     {
+      "t": 1141,
+      "type": "app",
+      "detail": "page_open trip/108"
+     },
+     {
+      "t": 1143,
+      "type": "nav",
+      "detail": "#trip/108"
+     },
+     {
+      "t": 1263,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   },
+   {
+    "order": 2,
+    "scenario": "S2",
+    "attempt": 1,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T04:43:49.509Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 22.6,
+    "clicks": 14,
+    "misclicks": 1,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 423,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 509,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 511,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 521,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 1023,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 2239,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 2240,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 4932,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 5808,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 5809,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 8184,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 8186,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 10139,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 10140,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 14036,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 14039,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 18356,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 18359,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 18560,
+      "type": "app",
+      "detail": "trip_created 109"
+     },
+     {
+      "t": 18560,
+      "type": "app",
+      "detail": "page_open trip/109"
+     },
+     {
+      "t": 18560,
+      "type": "nav",
+      "detail": "#trip/109"
+     },
+     {
+      "t": 19770,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 19872,
+      "type": "app",
+      "detail": "page_open trip/109/resources"
+     },
+     {
+      "t": 19872,
+      "type": "nav",
+      "detail": "#trip/109/resources"
+     },
+     {
+      "t": 19958,
+      "type": "app",
+      "detail": "resources_open 109"
+     },
+     {
+      "t": 20517,
+      "type": "click",
+      "detail": "button[driver] «Д. В. КузнецовСвободен · кат. »"
+     },
+     {
+      "t": 20638,
+      "type": "app",
+      "detail": "driver_select 4"
+     },
+     {
+      "t": 20857,
+      "type": "click",
+      "detail": "button[vehicle] «Volvo · Е321ЕЕ 02Свободен · 25»"
+     },
+     {
+      "t": 21002,
+      "type": "app",
+      "detail": "vehicle_select 4"
+     },
+     {
+      "t": 21002,
+      "type": "app",
+      "detail": "availability_check 109"
+     },
+     {
+      "t": 21741,
+      "type": "misclick",
+      "detail": "div[row] «СохранитьОтменить»"
+     },
+     {
+      "t": 22051,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 22295,
+      "type": "app",
+      "detail": "assign 109"
+     },
+     {
+      "t": 22300,
+      "type": "app",
+      "detail": "page_open trip/109"
+     },
+     {
+      "t": 22301,
+      "type": "nav",
+      "detail": "#trip/109"
+     },
+     {
+      "t": 22590,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "109"
+   },
+   {
+    "order": 3,
+    "scenario": "S3",
+    "attempt": 1,
+    "title": "Статус рейса",
+    "limit_s": 180,
+    "started_at": "2026-12-01T04:44:14.998Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 7,
+    "clicks": 5,
+    "misclicks": 1,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 6,
+    "calendar_used": 0,
+    "dates_typed": 0,
+    "searches": 1,
+    "zero_searches": 0,
+    "search_successes": 1,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 1087,
+      "type": "click",
+      "detail": "input[search_q]"
+     },
+     {
+      "t": 2593,
+      "type": "input",
+      "detail": "search_q"
+     },
+     {
+      "t": 2593,
+      "type": "app",
+      "detail": "search_submit search"
+     },
+     {
+      "t": 2598,
+      "type": "search",
+      "detail": "«104» → 1 (цель найдена)"
+     },
+     {
+      "t": 3693,
+      "type": "misclick",
+      "detail": "div[wrap] «ПеревозкиПоиск, просмотр и пла»"
+     },
+     {
+      "t": 4043,
+      "type": "click",
+      "detail": "a[card_open] «Открыть карточку»"
+     },
+     {
+      "t": 4150,
+      "type": "app",
+      "detail": "card_open 104"
+     },
+     {
+      "t": 4155,
+      "type": "app",
+      "detail": "page_open trip/104"
+     },
+     {
+      "t": 4156,
+      "type": "nav",
+      "detail": "#trip/104"
+     },
+     {
+      "t": 5604,
+      "type": "click",
+      "detail": "select[status_new] «В пути (текущий)ЗадержкаВыполн»"
+     },
+     {
+      "t": 6368,
+      "type": "app",
+      "detail": "status_select 104"
+     },
+     {
+      "t": 6713,
+      "type": "click",
+      "detail": "button[status_save] «Изменить статус»"
+     },
+     {
+      "t": 6811,
+      "type": "app",
+      "detail": "status_change 104 → done"
+     },
+     {
+      "t": 7021,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": true,
+    "created_ids": ""
+   },
+   {
+    "order": 4,
+    "scenario": "S2",
+    "attempt": 2,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T04:44:25.474Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 24.8,
+    "clicks": 12,
+    "misclicks": 0,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 6,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 529,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 627,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 631,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 644,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 1261,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 4196,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 4198,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 6446,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 6448,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 9592,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 9594,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 11439,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 11442,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 15291,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 15294,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 20733,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 20736,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 20895,
+      "type": "app",
+      "detail": "trip_created 110"
+     },
+     {
+      "t": 20897,
+      "type": "app",
+      "detail": "page_open trip/110"
+     },
+     {
+      "t": 20897,
+      "type": "nav",
+      "detail": "#trip/110"
+     },
+     {
+      "t": 22200,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 22303,
+      "type": "app",
+      "detail": "page_open trip/110/resources"
+     },
+     {
+      "t": 22304,
+      "type": "nav",
+      "detail": "#trip/110/resources"
+     },
+     {
+      "t": 22344,
+      "type": "app",
+      "detail": "resources_open 110"
+     },
+     {
+      "t": 22877,
+      "type": "click",
+      "detail": "button[driver] «И. И. ИвановСвободен · кат. C,»"
+     },
+     {
+      "t": 22982,
+      "type": "app",
+      "detail": "driver_select 1"
+     },
+     {
+      "t": 23237,
+      "type": "click",
+      "detail": "button[vehicle] «Volvo · Е321ЕЕ 02Свободен · 25»"
+     },
+     {
+      "t": 23333,
+      "type": "app",
+      "detail": "vehicle_select 4"
+     },
+     {
+      "t": 23334,
+      "type": "app",
+      "detail": "availability_check 110"
+     },
+     {
+      "t": 24324,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 24514,
+      "type": "app",
+      "detail": "assign 110"
+     },
+     {
+      "t": 24516,
+      "type": "app",
+      "detail": "page_open trip/110"
+     },
+     {
+      "t": 24517,
+      "type": "nav",
+      "detail": "#trip/110"
+     },
+     {
+      "t": 24830,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "110"
+   },
+   {
+    "order": 5,
+    "scenario": "S4",
+    "attempt": 1,
+    "title": "Статистика",
+    "limit_s": 240,
+    "started_at": "2026-12-01T04:44:53.837Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 7.2,
+    "clicks": 7,
+    "misclicks": 2,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 1,
+    "assists": 0,
+    "seq": 7,
+    "calendar_used": 1,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "4",
+    "correct": 4,
+    "note": "ответ 4, верно 4",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 486,
+      "type": "misclick",
+      "detail": "nav[site-menu] «ПеревозкиСтатистикаОтчётыСправ»"
+     },
+     {
+      "t": 888,
+      "type": "click",
+      "detail": "a[stats] «Статистика»"
+     },
+     {
+      "t": 993,
+      "type": "app",
+      "detail": "page_open stats"
+     },
+     {
+      "t": 1009,
+      "type": "nav",
+      "detail": "#stats"
+     },
+     {
+      "t": 1766,
+      "type": "click",
+      "detail": "button[calbtn]"
+     },
+     {
+      "t": 1870,
+      "type": "app",
+      "detail": "calendar_open st_to"
+     },
+     {
+      "t": 2992,
+      "type": "click",
+      "detail": "button «‹»"
+     },
+     {
+      "t": 3722,
+      "type": "click",
+      "detail": "button[30] «30»"
+     },
+     {
+      "t": 3834,
+      "type": "date",
+      "detail": "st_to календарь"
+     },
+     {
+      "t": 4666,
+      "type": "misclick",
+      "detail": "main[screen] «Статистика перевозокПоказатели»"
+     },
+     {
+      "t": 4985,
+      "type": "click",
+      "detail": "button[stats_show] «Показать»"
+     },
+     {
+      "t": 5124,
+      "type": "app",
+      "detail": "stats 2026-11-01..2026-11-30 total=7"
+     },
+     {
+      "t": 7227,
+      "type": "end",
+      "detail": "success · ответ 4, верно 4"
+     },
+     {
+      "t": 7235,
+      "type": "app",
+      "detail": "stats 2026-11-01..2026-11-30 total=7"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   },
+   {
+    "order": 6,
+    "scenario": "S2",
+    "attempt": 3,
+    "title": "Новая перевозка",
+    "limit_s": 360,
+    "started_at": "2026-12-01T04:45:04.146Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 25.8,
+    "clicks": 13,
+    "misclicks": 1,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 4,
+    "assists": 0,
+    "seq": 6,
+    "calendar_used": 0,
+    "dates_typed": 2,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 1,
+    "funnel_created": 1,
+    "funnel_assigned": 1,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 419,
+      "type": "click",
+      "detail": "button[trip_new] «Добавить перевозку»"
+     },
+     {
+      "t": 512,
+      "type": "app",
+      "detail": "trip_create_start new"
+     },
+     {
+      "t": 516,
+      "type": "app",
+      "detail": "page_open trip/new"
+     },
+     {
+      "t": 530,
+      "type": "nav",
+      "detail": "#trip/new"
+     },
+     {
+      "t": 1143,
+      "type": "click",
+      "detail": "input[origin]"
+     },
+     {
+      "t": 2874,
+      "type": "click",
+      "detail": "input[destination]"
+     },
+     {
+      "t": 2877,
+      "type": "input",
+      "detail": "origin"
+     },
+     {
+      "t": 5685,
+      "type": "click",
+      "detail": "input[cargo]"
+     },
+     {
+      "t": 5686,
+      "type": "input",
+      "detail": "destination"
+     },
+     {
+      "t": 8119,
+      "type": "misclick",
+      "detail": "div[row] «Пункт отправленияПункт назначе»"
+     },
+     {
+      "t": 8121,
+      "type": "input",
+      "detail": "cargo"
+     },
+     {
+      "t": 8496,
+      "type": "click",
+      "detail": "input[mass_t]"
+     },
+     {
+      "t": 10366,
+      "type": "click",
+      "detail": "input[dep]"
+     },
+     {
+      "t": 10367,
+      "type": "input",
+      "detail": "mass_t"
+     },
+     {
+      "t": 15562,
+      "type": "click",
+      "detail": "input[arr]"
+     },
+     {
+      "t": 15564,
+      "type": "date",
+      "detail": "dep вручную"
+     },
+     {
+      "t": 22101,
+      "type": "click",
+      "detail": "button[trip_create] «Создать перевозку»"
+     },
+     {
+      "t": 22104,
+      "type": "date",
+      "detail": "arr вручную"
+     },
+     {
+      "t": 22320,
+      "type": "app",
+      "detail": "trip_created 111"
+     },
+     {
+      "t": 22322,
+      "type": "app",
+      "detail": "page_open trip/111"
+     },
+     {
+      "t": 22323,
+      "type": "nav",
+      "detail": "#trip/111"
+     },
+     {
+      "t": 23437,
+      "type": "click",
+      "detail": "a[res_open] «Назначить ресурсы»"
+     },
+     {
+      "t": 23543,
+      "type": "app",
+      "detail": "page_open trip/111/resources"
+     },
+     {
+      "t": 23547,
+      "type": "nav",
+      "detail": "#trip/111/resources"
+     },
+     {
+      "t": 23597,
+      "type": "app",
+      "detail": "resources_open 111"
+     },
+     {
+      "t": 24652,
+      "type": "click",
+      "detail": "button[driver] «П. Н. ОрловСвободен · кат. C, »"
+     },
+     {
+      "t": 24739,
+      "type": "app",
+      "detail": "driver_select 2"
+     },
+     {
+      "t": 25029,
+      "type": "click",
+      "detail": "button[vehicle] «Volvo · Е321ЕЕ 02Свободен · 25»"
+     },
+     {
+      "t": 25136,
+      "type": "app",
+      "detail": "vehicle_select 4"
+     },
+     {
+      "t": 25137,
+      "type": "app",
+      "detail": "availability_check 111"
+     },
+     {
+      "t": 25622,
+      "type": "click",
+      "detail": "button[res_save] «Сохранить»"
+     },
+     {
+      "t": 25750,
+      "type": "app",
+      "detail": "assign 111"
+     },
+     {
+      "t": 25751,
+      "type": "app",
+      "detail": "page_open trip/111"
+     },
+     {
+      "t": 25752,
+      "type": "nav",
+      "detail": "#trip/111"
+     },
+     {
+      "t": 25831,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": "111"
+   },
+   {
+    "order": 7,
+    "scenario": "S5",
+    "attempt": 1,
+    "title": "Отчёт",
+    "limit_s": 300,
+    "started_at": "2026-12-01T04:45:32.926Z",
+    "result": "success",
+    "score": 1,
+    "time_s": 10,
+    "clicks": 9,
+    "misclicks": 2,
+    "errors": 0,
+    "backtracks": 0,
+    "navigations": 2,
+    "assists": 0,
+    "seq": 6,
+    "calendar_used": 1,
+    "dates_typed": 0,
+    "searches": 0,
+    "zero_searches": 0,
+    "search_successes": 0,
+    "active_filter_used": 0,
+    "status_filter_used": 0,
+    "funnel_form": 0,
+    "funnel_created": 0,
+    "funnel_assigned": 0,
+    "answer": "",
+    "correct": "",
+    "note": "",
+    "error_list": [],
+    "events": [
+     {
+      "t": 0,
+      "type": "start",
+      "detail": "#list"
+     },
+     {
+      "t": 593,
+      "type": "misclick",
+      "detail": "nav[site-menu] «ПеревозкиСтатистикаОтчётыСправ»"
+     },
+     {
+      "t": 992,
+      "type": "misclick",
+      "detail": "nav[site-menu] «ПеревозкиСтатистикаОтчётыСправ»"
+     },
+     {
+      "t": 1426,
+      "type": "click",
+      "detail": "a[reports] «Отчёты»"
+     },
+     {
+      "t": 1568,
+      "type": "app",
+      "detail": "page_open reports"
+     },
+     {
+      "t": 1576,
+      "type": "nav",
+      "detail": "#reports"
+     },
+     {
+      "t": 2596,
+      "type": "click",
+      "detail": "button[calbtn]"
+     },
+     {
+      "t": 2747,
+      "type": "app",
+      "detail": "calendar_open rep_to"
+     },
+     {
+      "t": 3495,
+      "type": "click",
+      "detail": "button «‹»"
+     },
+     {
+      "t": 4839,
+      "type": "click",
+      "detail": "button[30] «30»"
+     },
+     {
+      "t": 4925,
+      "type": "date",
+      "detail": "rep_to календарь"
+     },
+     {
+      "t": 6032,
+      "type": "click",
+      "detail": "label[check] «Количество перевозок»"
+     },
+     {
+      "t": 6131,
+      "type": "app",
+      "detail": "report_indicator_toggle count"
+     },
+     {
+      "t": 6691,
+      "type": "click",
+      "detail": "button[report_generate] «Сформировать»"
+     },
+     {
+      "t": 6817,
+      "type": "app",
+      "detail": "page_open report"
+     },
+     {
+      "t": 6819,
+      "type": "nav",
+      "detail": "#report"
+     },
+     {
+      "t": 9734,
+      "type": "click",
+      "detail": "button[report_save] «Сохранить»"
+     },
+     {
+      "t": 9826,
+      "type": "app",
+      "detail": "report_save 2026-11-01..2026-11-30"
+     },
+     {
+      "t": 10045,
+      "type": "end",
+      "detail": "success"
+     }
+    ],
+    "dirty": false,
+    "created_ids": ""
+   }
+  ],
+  "survey": {
+   "sus": [
+    5,
+    2,
+    5,
+    1,
+    5,
+    1,
+    5,
+    1,
+    5,
+    1
+   ],
+   "umux": [
+    7,
+    6
+   ],
+   "nps": 10,
+   "ces": 1,
+   "csat": 5,
+   "likert": [
+    5,
+    5,
+    5
+   ],
+   "comment": ""
+  }
+ }
+]

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Грузоперевозки</title>
+<script src="/perf.js"></script>
+<link rel="stylesheet" href="/style.css">
+<script src="/logger.js"></script>
+</head>
+<body class="booting">
+<noscript><style>.booting{visibility:visible}</style></noscript>
+<header class="site-header"><div class="wrap">
+  <div class="brand"><img class="logo" src="/logo.svg" width="40" height="40" alt=""><div><h1>Грузоперевозки</h1><p>Планирование и контроль рейсов</p></div></div>
+  <div class="hdr-user" id="hdrUser" hidden><span>Пользователь</span><div class="userbox" id="userBox"></div></div>
+  <button type="button" class="btn hdr-btn" id="btnProfile" data-nav="profile" hidden>Профиль</button>
+  <button type="button" class="btn hdr-btn" id="btnLogout" data-act="logout" hidden>Выйти</button>
+  <nav class="site-menu" id="menu" aria-label="Главное меню"></nav>
+</div></header>
+
+<div class="wrap content"><main class="screen" id="app"></main></div>
+
+<footer class="site-footer"><div class="wrap"><span>Грузоперевозки · информационная система оператора-перевозчика</span><span>Планирование · Контроль · Отчётность</span></div></footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
